@@ -1,0 +1,172 @@
+{
+  "id": "forever-auction-5d2b8e61c4a7f309",
+  "name": "경매장 조회",
+  "version": "1.0.0",
+  "api": 1,
+  "author": "ChatMatrix Reader",
+  "description": "블리자드 경매장 API로 받은 경매 자료를 실제 경매장처럼 분류 트리, 이름 검색, 최저가순 목록으로 조회합니다(와우 포에버 북미). 아이템별 가격, 수량, 남은 시간을 보여 줍니다. 이름과 분류는 플러그인에 들어 있는 자료(data/items.json)를 쓰고, 없는 아이템은 게임에서 직접 받습니다(ChatMatrix 애드온의 요청 기능). 게임의 아이템 툴팁과 번역창의 아이템 링크 툴팁 아래에 경매장 최저가와 등록 수량도 보여 줍니다. 블리자드 개발자 키(client id, secret)를 각자 발급해서 설정에 넣어야 합니다.",
+  "main": "background.html",
+  "optionsPage": "options.html",
+  "permissions": {
+    "net": [
+      "oauth.battle.net",
+      "us.api.blizzard.com"
+    ],
+    "external": [
+      "wow.zamimg.com",
+      "nether.wowhead.com"
+    ],
+    "gamedata": true,
+    "tooltip": true,
+    "actions": true,
+    "chat.inject": true,
+    "storage": true,
+    "files": true,
+    "windows": true
+  },
+  "reasons": {
+    "net": "oauth.battle.net에서 토큰을 받고, us.api.blizzard.com에서 경매 자료(선택한 경매장과 그 경매장의 재료·소모품 목록, 두 가지)를 받습니다(경매 자료 받기만: 아이템 이름은 이 주소에서 받지 않습니다). 자동 갱신이 켜져 있으면 새 자료가 만들어질 시각에 맞춰 받고, 아직 안 만들어졌으면 변경 여부만 묻는 짧은 요청을 2~5분 간격으로 보냅니다. 다른 주소에는 접속하지 않습니다.",
+    "external": "아이템 툴팁을 Wowhead가 정한 방식으로 보여 주려고 Wowhead의 툴팁 스크립트(wow.zamimg.com/js/tooltips.js)를 이 플러그인의 창 안에서 실행합니다. 그 스크립트가 nether.wowhead.com에 아이템 번호와 보너스 번호를 보내 툴팁을 받고, wow.zamimg.com에서 그림을 받습니다. Blizzard 키와 경매 자료는 가지 않지만, 이 스크립트는 같은 창 안에서 실행됩니다.",
+    "gamedata": "ChatMatrix 애드온이 요청 글에 적힌 아이템 번호를 게임에 물어서 보내 주는 아이템 정보(번호, 이름, 분류, 레벨 등)를 받습니다. 채팅 내용은 받지 않습니다.",
+    "tooltip": "게임에서 아이템 툴팁이 뜰 때 그 아이템의 번호를 받아, 받아 둔 경매 자료에서 최저가와 등록 수량을 찾아 툴팁 옆에 한 상자로 보여 줍니다(받는 것은 아이템 번호와 툴팁 위치뿐이고, 채팅 내용은 받지 않습니다). 번역창에서 아이템 링크에 마우스를 올릴 때는 그 링크의 아이템 이름만 받아 같은 가격을 찾습니다.",
+    "actions": "게임 안에서 /cm request auction open 을 치거나 게임 매크로에 넣으면 경매 조회 창이 열립니다(창을 여는 동작 하나뿐이고, 다른 일은 하지 않습니다).",
+    "chat.inject": "아이템 정보를 게임에서 다 받았을 때와, 이름을 모르는 아이템이 있을 때 번역창에 안내 한 줄을 보여 줍니다.",
+    "storage": "설정과 상태를 기억합니다(디스크). 경매 자료는 디스크에 저장하지 않고, 플러그인 페이지들이 함께 쓰는 메모리(cmr.session)에만 두며 플러그인이 꺼지면 사라집니다.",
+    "files": "게임에서 받은 아이템의 이름과 분류(이름 자료에 없던 것)를 플러그인 폴더 안의 user/learned.json 파일에 기억합니다(개발자용 단추로 이름 자료 data/items.json에 합칠 수도 있습니다). 플러그인을 새 버전으로 덮어써도 남고, 이름 자료(data/items.json)와 같은 값이 되면 정리됩니다. 플러그인 폴더 밖에는 쓰지 않습니다.",
+    "windows": "경매 조회 창을 엽니다."
+  },
+  "options": [
+    {
+      "key": "kind",
+      "type": "select",
+      "label": "게임",
+      "default": "forever",
+      "choices": [
+        {
+          "value": "forever",
+          "label": "와우 포에버"
+        }
+      ],
+      "note": "지금은 와우 포에버만 됩니다. 다른 게임 버전은 나중에 추가합니다."
+    },
+    {
+      "key": "region",
+      "type": "select",
+      "label": "지역",
+      "default": "us",
+      "choices": [
+        {
+          "value": "us",
+          "label": "북미"
+        }
+      ],
+      "note": "지금은 북미만 됩니다."
+    },
+    {
+      "key": "server",
+      "type": "select",
+      "label": "서버(룰셋)",
+      "default": "normal",
+      "choices": [
+        {
+          "value": "normal",
+          "label": "일반 (Normal)"
+        },
+        {
+          "value": "pvp",
+          "label": "전쟁 (PvP)"
+        },
+        {
+          "value": "rp",
+          "label": "롤플레잉 (RP)"
+        },
+        {
+          "value": "rppvp",
+          "label": "롤플레잉 전쟁 (RP PvP)"
+        },
+        {
+          "value": "hardcore",
+          "label": "하드코어 (아직 열리지 않음)"
+        }
+      ]
+    },
+    {
+      "key": "suffix_first",
+      "type": "check",
+      "label": "접미사(호랑이의 등)를 이름 앞에 붙이기",
+      "default": true,
+      "note": "켜면 \"호랑이의 견습전사용 셔츠\", 끄면 Wowhead처럼 \"견습전사용 셔츠 호랑이의\"로 보입니다."
+    },
+    {
+      "key": "tooltip_price",
+      "type": "check",
+      "label": "게임 아이템 툴팁 옆에 경매장 가격 보이기",
+      "default": true,
+      "note": "게임에서 아이템에 마우스를 올리면 받아 둔 경매 자료의 최저가와 등록 수량을 툴팁 옆에 보여 줍니다. 애드온의 \"툴팁 정보를 리더에게 보내기\"가 켜져 있어야 하고, 옵션 > 플러그인에서 아이템 툴팁 권한을 허용해야 합니다. 경매 자료가 없거나 그 아이템이 경매에 없으면 아무것도 보이지 않습니다."
+    },
+    {
+      "key": "game_locale",
+      "type": "select",
+      "label": "게임 언어(애드온이 보내는 이름의 언어)",
+      "default": "koKR",
+      "choices": [
+        {
+          "value": "koKR",
+          "label": "한국어 (koKR)"
+        },
+        {
+          "value": "enUS",
+          "label": "영어 (enUS)"
+        }
+      ],
+      "note": "요청 글에 적히고, 이 언어가 아닌 이름은 버립니다. 게임 클라이언트의 언어와 같아야 합니다."
+    },
+    {
+      "key": "faction",
+      "type": "select",
+      "label": "진영",
+      "default": "horde",
+      "choices": [
+        {
+          "value": "horde",
+          "label": "호드"
+        },
+        {
+          "value": "alliance",
+          "label": "얼라이언스"
+        },
+        {
+          "value": "neutral",
+          "label": "중립 (Blackwater)"
+        },
+        {
+          "value": "all",
+          "label": "모두 (세 번 받습니다)"
+        }
+      ]
+    },
+    {
+      "key": "auto_refresh",
+      "type": "check",
+      "label": "경매장 자료 자동 갱신",
+      "default": true,
+      "note": "켜면 블리자드가 경매 자료를 새로 만든 시각(약 1시간마다)에서 1분 뒤에 자동으로 받아 메모리의 이전 자료를 바꿉니다. Client ID와 Secret을 둘 다 넣은 뒤부터 시작하고, 넣기 전에는 아무것도 요청하지 않습니다. 끄면 창의 '지금 갱신'으로만 받습니다. 자료는 디스크에 저장하지 않습니다."
+    }
+  ],
+  "windows": [
+    {
+      "id": "auction",
+      "title": "경매장 조회",
+      "page": "auction.html",
+      "width": 960,
+      "height": 680
+    }
+  ],
+  "alias": "auction",
+  "actions": [
+    {
+      "id": "open",
+      "label": "경매 조회 창 열기"
+    }
+  ]
+}

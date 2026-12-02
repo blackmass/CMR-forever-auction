@@ -1,0 +1,109 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="__sdk/theme.css">
+<style>input { width: 100%; box-sizing: border-box; } .row { margin: 6px 0; }
+  .grid { border-collapse: collapse; width: 100%; } .grid th, .grid td { text-align: left; padding: 2px 6px; border-bottom: 1px solid var(--line); vertical-align: top; } .grid .r { text-align: right; }
+  .mono { font-family: Consolas, monospace; font-size: 12px; word-break: break-all; } pre.mono { white-space: pre-wrap; } details { margin: 8px 0; }</style>
+</head>
+<body>
+<div class="row"><b>블리자드 개발자 키</b> <small class="note">(각자 발급합니다. 이 키는 경매 자료를 받는 데만 쓰입니다)</small></div>
+<div class="row"><label for="cid">Client ID</label><input id="cid" autocomplete="off" spellcheck="false"></div>
+<div class="row"><label for="sec">Client Secret</label><input id="sec" type="password" autocomplete="off" spellcheck="false"></div>
+<div class="row">
+  <button id="save">저장</button> <button id="test">연결 시험</button> <button id="open">경매장 창 열기</button> <span id="state" class="note"></span>
+</div>
+<div class="row"><b>게임에서 받은 아이템 정보</b> <small class="note">(이름 자료에 없는 아이템의 이름과 분류를 게임이 직접 알려 줍니다)</small></div>
+<div class="row"><span id="gameState" class="note">상태를 읽는 중…</span></div>
+<small class="note">경매 조회 창 왼쪽 트리 맨 아래 "미분류"에서 요청 글을 복사하고, 게임에서 /cm request 로 연 '요청' 탭에 붙여 넣어 '요청하기'를 누릅니다 (ChatMatrix 애드온이 필요합니다). 자세한 순서는 README.md에 있습니다. 받은 것은 이 프로그램의 저장 폴더(plugin-data)에 쌓입니다.</small>
+<div class="row"><b>받는 경매 자료는 이렇게 구성됩니다</b></div>
+<small class="note">고른 서버(룰셋)와 진영의 경매장마다 <b>두 가지</b>를 받아 한 목록으로 합쳐 보여 줍니다(진영 "모두"는 3개 경매장 x 2 = 6번). ① 경매장 자체(<code>/data/wow/ruleset/&lt;룰셋&gt;/auctions/&lt;경매장 번호&gt;</code>): 장비 같은 일반 품목. ② 그 경매장의 재료, 소모품(commodities: <code>/data/wow/ruleset/&lt;룰셋&gt;/auctions/&lt;경매장 번호&gt;/commodities</code>): 경매 개편 이후 재료와 소모품은 ①에 없고 ②에만 있습니다(예: 리넨 옷감). 공식 서버는 재료가 지역 전체 한 목록이지만 포에버는 경매장(진영)별로 따로 있습니다. 둘 다 약 1시간마다 새로 만들어지고, 다음 받기는 먼저 만들어지는 쪽에 맞춥니다. ②를 받지 못하면 ①만 보이고 창에 이유가 나옵니다.</small>
+<details id="dev"><summary>개발자용: 학습한 아이템을 본체 자료에 합치기</summary>
+  <small class="note">플러그인을 다른 사람에게 줄 때 쓰는 단계입니다. 게임에서 받아 <code>user/learned.json</code>에 모아 둔 아이템(이름, 분류, 레벨 등)을 플러그인에 들어 있는 이름 자료 <code>data/items.json</code>에 합치고, 모아 둔 것(게임이 모른다고 한 번호 포함)을 <b>모두 지웁니다</b>. 같은 번호가 이미 있으면 게임에서 받은 값으로 바뀝니다. 합친 뒤에는 플러그인 폴더의 <code>data/items.json</code>을 다음 배포에 넣으세요(<code>user/</code>는 넣지 않습니다). 플러그인이 켜져 있어야 하고, 이미 열린 창은 다시 열어야 새 자료로 보입니다.</small>
+  <div class="row"><span id="devInfo" class="note"></span></div>
+  <div class="row"><button id="devMerge">본체 자료에 합치고 모아 둔 것 지우기</button> <span id="devState" class="note"></span></div>
+</details>
+<details id="survey"><summary>받은 자료 조사 (경매 자료에서 이 플러그인이 읽은 모든 필드)</summary><div id="surveybody" class="note">펼치면 지금 메모리에 있는 경매 자료를 읽어 보여 줍니다.</div></details>
+<small class="note">아이템에 마우스를 올리면 Wowhead(nether.wowhead.com)에서 툴팁을 받아 옵니다. 그곳으로는 아이템 번호와 보너스 번호만 보내집니다. 키와 경매 자료는 가지 않습니다.</small><br>
+<small class="note">키는 이 프로그램의 설정 파일(config.json)에 그대로(암호화 없이) 저장됩니다. 화면을 공유하거나 설정 파일을 남에게 보낼 때 조심하세요. 키는 이 플러그인에서 oauth.battle.net 한 곳으로만 보내집니다.
+ 발급: 블리자드 개발자 포털에서 클라이언트를 만들면 Client ID와 Secret을 받습니다(리다이렉트 주소는 쓰이지 않습니다).</small>
+<script src="__sdk/plugin.js"></script>
+<script type="module">
+import { plan } from './sources.mjs';
+import { Blizzard } from './blizzard.mjs';
+import { readFeed, buildStore } from './auctionfeed.mjs';
+import { Catalog } from './catalog.mjs';
+import { Learned, readLearned } from './names.mjs';
+import { surveyNodes } from './survey.mjs';
+const cid = document.getElementById('cid'), sec = document.getElementById('sec'), state = document.getElementById('state');
+const say = t => { state.textContent = t; };
+const show = v => { if (document.activeElement !== cid) cid.value = v.client_id || ''; if (document.activeElement !== sec) sec.value = v.client_secret || ''; };
+let opts = await cmr.options.get();
+show(opts);
+cmr.options.onChange(v => { opts = v; show(v); });
+const save = async () => { await cmr.options.set({ client_id: cid.value.trim(), client_secret: sec.value.trim() }); };
+document.getElementById('save').onclick = async () => { try { await save(); say('저장함'); } catch (e) { say('실패: ' + e.message); } };
+document.getElementById('open').onclick = () => cmr.windows.open('auction').catch(e => say('실패: ' + e.message));
+// what the background page (gameservice.mjs) took from the game: written by it about once a second while something comes in
+const gameState = document.getElementById('gameState');
+async function showGame() {
+  try {
+    const st = await cmr.storage.get('fill:status');
+    if (!st) { gameState.textContent = '아직 게임에서 받은 것이 없습니다'; return; }
+    const stale = Date.now() - (st.saved || 0) > 15000;
+    const last = st.req ? ` · 마지막 요청 ${st.req}: 받음 ${st.rows}개, 게임이 모른다고 한 번호 ${st.fails - (st.timeouts || 0)}개${st.timeouts ? `, 대답 없음 ${st.timeouts}개` : ''}${st.bad ? `, 버린 줄 ${st.bad}개` : ''}${st.wrongLocale ? `, 다른 언어 ${st.wrongLocale}개` : ''}` + (st.done ? ' (끝남)' : '') : '';
+    gameState.textContent = `받아 둔 아이템 ${st.known.toLocaleString('en-US')}개 · 게임이 모른다고 한 번호 ${st.misses}개${last}` + (st.error ? ` · 오류: ${st.error}` : '') + (stale && !st.done ? ' · (상태가 오래되었습니다)' : '');
+  } catch { /* the next time */ }
+}
+showGame(); setInterval(showGame, 2000);
+// the developer's step (the background page does it: it holds the rows; asked by a key of the storage, answered by another)
+const devInfo = document.getElementById('devInfo'), devState = document.getElementById('devState'), devBtn = document.getElementById('devMerge');
+const devShow = async () => { try { const st = await cmr.storage.get('fill:status'); devInfo.textContent = st ? `지금 모아 둔 것: 아이템 ${Number(st.known || 0).toLocaleString('en-US')}개, 게임이 모른다고 한 번호 ${Number(st.misses || 0)}개` : ''; } catch { /* the next time */ } };
+setInterval(devShow, 2000); devShow();
+let armed = 0;
+devBtn.onclick = async () => {
+  if (!armed) { armed = setTimeout(() => { armed = 0; devBtn.textContent = '본체 자료에 합치고 모아 둔 것 지우기'; }, 6000); devBtn.textContent = '정말 합치고 지웁니다: 한 번 더 누르세요'; return; }
+  clearTimeout(armed); armed = 0; devBtn.textContent = '본체 자료에 합치고 모아 둔 것 지우기'; devBtn.disabled = true; devState.textContent = '합치는 중…';
+  const id = Date.now();
+  try {
+    await cmr.storage.set('fill:cmd', { id, op: 'merge' });
+    for (let i = 0; i < 30; i++) {
+      await new Promise(r => setTimeout(r, 1000));
+      const r = await cmr.storage.get('fill:cmdres');
+      if (r && r.id === id) { devState.textContent = r.ok ? `끝: 본체에 ${r.added}개 추가, ${r.replaced}개 값이 바뀜, ${r.same}개 같음${r.skipped ? `, ${r.skipped}개 건너뜀` : ''} (본체 아이템 ${r.items.toLocaleString('en-US')}개). 모아 둔 것을 지웠습니다. data/items.json을 다음 배포에 넣으세요.` : '실패: ' + r.error; devBtn.disabled = false; return; }
+    }
+    devState.textContent = '답이 없습니다: 플러그인이 켜져 있는지 확인하세요';
+  } catch (e) { devState.textContent = '실패: ' + e.message; }
+  devBtn.disabled = false;
+};
+// the survey of the auction data (shown when it is opened: the data is read from the memory that the pages share; it takes a moment)
+const surveyBox = document.getElementById('survey'), surveyBody = document.getElementById('surveybody');
+let surveyVer = null;
+async function showSurvey() {
+  try {
+    const feed = await readFeed(cmr);
+    if (!feed) { surveyBody.textContent = '메모리에 경매 자료가 없습니다. 경매 조회 창에서 받거나 자동 갱신을 켜세요.'; surveyVer = null; return; }
+    if (feed.meta.ver === surveyVer) return;
+    surveyBody.textContent = '읽는 중…';
+    await new Promise(r => setTimeout(r, 0));
+    let catalog = new Catalog(null);
+    try { const r = await fetch('data/items.json'); if (r.ok) catalog = new Catalog(await r.json()); } catch { /* no file */ }
+    const learned = (await readLearned(cmr.files)) || new Learned();
+    for (const [id, row] of learned.rows) catalog.learn(id, row);
+    const store = buildStore(feed, v => catalog.suffixOfVariant(v));
+    const mk = (tag, props, ...kids) => { const e = document.createElement(tag); for (const [k, v] of Object.entries(props || {})) { if (k === 'class') e.className = v; else e.setAttribute(k, v); } for (const x of kids.flat()) e.append(x instanceof Node ? x : String(x)); return e; };
+    surveyBody.replaceChildren(...surveyNodes({ el: mk, store, all: store.products(), catalog, learned }));
+    surveyVer = feed.meta.ver;
+  } catch (e) { surveyBody.textContent = '읽지 못했습니다: ' + String((e && e.message) || e); }
+}
+surveyBox.addEventListener('toggle', () => { if (surveyBox.open) showSurvey(); });
+document.getElementById('test').onclick = async () => {
+  try {
+    await save();
+    say('토큰을 받는 중…');
+    const p = plan({ kind: opts.kind, region: opts.region, server: opts.server, faction: opts.faction });
+    await new Blizzard(cmr).token(p, { id: cid.value.trim(), secret: sec.value.trim() });
+    say('연결됨: 토큰을 받았습니다');
+  } catch (e) { say('실패: ' + e.message); }
+};
+</script>
+</body></html>

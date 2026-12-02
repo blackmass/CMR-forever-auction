@@ -1,0 +1,401 @@
+/* The tooltip part of the style sheet of Wowhead (https://wow.zamimg.com/css/universal.css): only the rules whose selectors start with .wowhead-tooltip. Made by tools/build_tooltip_css.mjs. */
+.wowhead-tooltip .q a{color:#ffd100 !important;--color: #ffd100}
+.wowhead-tooltip .q0 a{color:#9d9d9d !important;--color: #9d9d9d}
+.wowhead-tooltip .q1 a{color:#fff !important;--color: #fff}
+.wowhead-tooltip .q2 a{color:#1eff00 !important;--color: #1eff00}
+.wowhead-tooltip .q3 a{color:#0070dd !important;--color: #0070dd}
+.wowhead-tooltip .q4 a{color:#a335ee !important;--color: #a335ee}
+.wowhead-tooltip .q5 a{color:#ff8000 !important;--color: #ff8000}
+.wowhead-tooltip .q6 a{color:#e5cc80 !important;--color: #e5cc80}
+.wowhead-tooltip .q7 a{color:#0cf !important;--color: #0cf}
+.wowhead-tooltip .q8 a{color:#0cf !important;--color: #0cf}
+.wowhead-tooltip .q9 a{color:#71d5ff !important;--color: #71d5ff}
+.wowhead-tooltip .q10 a{color:#ff4040 !important;--color: #ff4040}
+.wowhead-tooltip .q13 a{color:#ffff98 !important;--color: #ffff98}
+.wowhead-tooltip .q14 a{color:#8788ee !important;--color: #8788ee}
+.wowhead-tooltip .q,.wowhead-tooltip .q a,.wowhead-tooltip .color-q,.wowhead-tooltip .wowhead-tooltip .q a,.wowhead-tooltip .q.fa:before{color:#ffd100 !important;--color: #ffd100}
+.wowhead-tooltip option.q:checked{background:#ffd100 !important;color:#282828 !important}
+.wowhead-tooltip .q-alt,.wowhead-tooltip .q-alt a,.wowhead-tooltip .q-alt.fa:before{color:#ffd100 !important}
+.wowhead-tooltip option.q-alt:checked{background:#ffd100 !important;color:#282828 !important}
+.wowhead-tooltip .q0,.wowhead-tooltip .q0 a,.wowhead-tooltip .color-q0,.wowhead-tooltip .wowhead-tooltip .q0 a,.wowhead-tooltip .q0.fa:before{color:#9d9d9d !important;--color: #9d9d9d}
+.wowhead-tooltip option.q0:checked{background:#9d9d9d !important;color:#282828 !important}
+.wowhead-tooltip .q0-alt,.wowhead-tooltip .q0-alt a,.wowhead-tooltip .q0-alt.fa:before{color:#9d9d9d !important}
+.wowhead-tooltip option.q0-alt:checked{background:#9d9d9d !important;color:#282828 !important}
+.wowhead-tooltip .q1,.wowhead-tooltip .q1 a,.wowhead-tooltip .color-q1,.wowhead-tooltip .wowhead-tooltip .q1 a,.wowhead-tooltip .q1.fa:before{color:#fff !important;--color: #fff}
+.wowhead-tooltip option.q1:checked{background:#fff !important;color:#282828 !important}
+.wowhead-tooltip .q1-alt,.wowhead-tooltip .q1-alt a,.wowhead-tooltip .q1-alt.fa:before{color:#fff !important}
+.wowhead-tooltip option.q1-alt:checked{background:#fff !important;color:#282828 !important}
+.wowhead-tooltip .q2,.wowhead-tooltip .q2 a,.wowhead-tooltip .color-q2,.wowhead-tooltip .wowhead-tooltip .q2 a,.wowhead-tooltip .q2.fa:before{color:#1eff00 !important;--color: #1eff00}
+.wowhead-tooltip option.q2:checked{background:#1eff00 !important;color:#282828 !important}
+.wowhead-tooltip .q2-alt,.wowhead-tooltip .q2-alt a,.wowhead-tooltip .q2-alt.fa:before{color:#1eff00 !important}
+.wowhead-tooltip option.q2-alt:checked{background:#1eff00 !important;color:#282828 !important}
+.wowhead-tooltip .q3,.wowhead-tooltip .q3 a,.wowhead-tooltip .color-q3,.wowhead-tooltip .wowhead-tooltip .q3 a,.wowhead-tooltip .q3.fa:before{color:#0070dd !important;--color: #0070dd}
+.wowhead-tooltip option.q3:checked{background:#0070dd !important;color:#282828 !important}
+.wowhead-tooltip .q3-alt,.wowhead-tooltip .q3-alt a,.wowhead-tooltip .q3-alt.fa:before{color:#0070dd !important}
+.wowhead-tooltip option.q3-alt:checked{background:#0070dd !important;color:#282828 !important}
+.wowhead-tooltip .q4,.wowhead-tooltip .q4 a,.wowhead-tooltip .color-q4,.wowhead-tooltip .wowhead-tooltip .q4 a,.wowhead-tooltip .q4.fa:before{color:#a335ee !important;--color: #a335ee}
+.wowhead-tooltip option.q4:checked{background:#a335ee !important;color:#282828 !important}
+.wowhead-tooltip .q4-alt,.wowhead-tooltip .q4-alt a,.wowhead-tooltip .q4-alt.fa:before{color:#9345ff !important}
+.wowhead-tooltip option.q4-alt:checked{background:#9345ff !important;color:#282828 !important}
+.wowhead-tooltip .q5,.wowhead-tooltip .q5 a,.wowhead-tooltip .color-q5,.wowhead-tooltip .wowhead-tooltip .q5 a,.wowhead-tooltip .q5.fa:before{color:#ff8000 !important;--color: #ff8000}
+.wowhead-tooltip option.q5:checked{background:#ff8000 !important;color:#282828 !important}
+.wowhead-tooltip .q5-alt,.wowhead-tooltip .q5-alt a,.wowhead-tooltip .q5-alt.fa:before{color:#ff8000 !important}
+.wowhead-tooltip option.q5-alt:checked{background:#ff8000 !important;color:#282828 !important}
+.wowhead-tooltip .q6,.wowhead-tooltip .q6 a,.wowhead-tooltip .color-q6,.wowhead-tooltip .wowhead-tooltip .q6 a,.wowhead-tooltip .q6.fa:before{color:#e5cc80 !important;--color: #e5cc80}
+.wowhead-tooltip option.q6:checked{background:#e5cc80 !important;color:#282828 !important}
+.wowhead-tooltip .q6-alt,.wowhead-tooltip .q6-alt a,.wowhead-tooltip .q6-alt.fa:before{color:#e5cc80 !important}
+.wowhead-tooltip option.q6-alt:checked{background:#e5cc80 !important;color:#282828 !important}
+.wowhead-tooltip .q7,.wowhead-tooltip .q7 a,.wowhead-tooltip .color-q7,.wowhead-tooltip .wowhead-tooltip .q7 a,.wowhead-tooltip .q7.fa:before{color:#0cf !important;--color: #0cf}
+.wowhead-tooltip option.q7:checked{background:#0cf !important;color:#282828 !important}
+.wowhead-tooltip .q7-alt,.wowhead-tooltip .q7-alt a,.wowhead-tooltip .q7-alt.fa:before{color:#0cf !important}
+.wowhead-tooltip option.q7-alt:checked{background:#0cf !important;color:#282828 !important}
+.wowhead-tooltip .q8,.wowhead-tooltip .q8 a,.wowhead-tooltip .color-q8,.wowhead-tooltip .wowhead-tooltip .q8 a,.wowhead-tooltip .q8.fa:before{color:#0cf !important;--color: #0cf}
+.wowhead-tooltip option.q8:checked{background:#0cf !important;color:#282828 !important}
+.wowhead-tooltip .q8-alt,.wowhead-tooltip .q8-alt a,.wowhead-tooltip .q8-alt.fa:before{color:#0cf !important}
+.wowhead-tooltip option.q8-alt:checked{background:#0cf !important;color:#282828 !important}
+.wowhead-tooltip .q9,.wowhead-tooltip .q9 a,.wowhead-tooltip .color-q9,.wowhead-tooltip .wowhead-tooltip .q9 a,.wowhead-tooltip .q9.fa:before{color:#71d5ff !important;--color: #71d5ff}
+.wowhead-tooltip option.q9:checked{background:#71d5ff !important;color:#282828 !important}
+.wowhead-tooltip .q9-alt,.wowhead-tooltip .q9-alt a,.wowhead-tooltip .q9-alt.fa:before{color:#71d5ff !important}
+.wowhead-tooltip option.q9-alt:checked{background:#71d5ff !important;color:#282828 !important}
+.wowhead-tooltip .q10,.wowhead-tooltip .q10 a,.wowhead-tooltip .color-q10,.wowhead-tooltip .wowhead-tooltip .q10 a,.wowhead-tooltip .q10.fa:before{color:#ff4040 !important;--color: #ff4040}
+.wowhead-tooltip option.q10:checked{background:#ff4040 !important;color:#282828 !important}
+.wowhead-tooltip .q10-alt,.wowhead-tooltip .q10-alt a,.wowhead-tooltip .q10-alt.fa:before{color:#ff4040 !important}
+.wowhead-tooltip option.q10-alt:checked{background:#ff4040 !important;color:#282828 !important}
+.wowhead-tooltip .q13,.wowhead-tooltip .q13 a,.wowhead-tooltip .color-q13,.wowhead-tooltip .wowhead-tooltip .q13 a,.wowhead-tooltip .q13.fa:before{color:#ffff98 !important;--color: #ffff98}
+.wowhead-tooltip option.q13:checked{background:#ffff98 !important;color:#282828 !important}
+.wowhead-tooltip .q13-alt,.wowhead-tooltip .q13-alt a,.wowhead-tooltip .q13-alt.fa:before{color:#ffff98 !important}
+.wowhead-tooltip option.q13-alt:checked{background:#ffff98 !important;color:#282828 !important}
+.wowhead-tooltip .q14,.wowhead-tooltip .q14 a,.wowhead-tooltip .color-q14,.wowhead-tooltip .wowhead-tooltip .q14 a,.wowhead-tooltip .q14.fa:before{color:#8788ee !important;--color: #8788ee}
+.wowhead-tooltip option.q14:checked{background:#8788ee !important;color:#282828 !important}
+.wowhead-tooltip .q14-alt,.wowhead-tooltip .q14-alt a,.wowhead-tooltip .q14-alt.fa:before{color:#8788ee !important}
+.wowhead-tooltip option.q14-alt:checked{background:#8788ee !important;color:#282828 !important}
+.wowhead-tooltip .c1,.wowhead-tooltip .c1 a{color:#c69b6d !important}
+.wowhead-tooltip option.c1:checked{background:#c69b6d !important;color:#282828 !important}
+.wowhead-tooltip .c1-alt,.wowhead-tooltip .c1-alt a{color:#c69b6d !important}
+.wowhead-tooltip option.c1-alt:checked{background:#c69b6d !important;color:#282828 !important}
+.wowhead-tooltip .c2,.wowhead-tooltip .c2 a{color:#f48cba !important}
+.wowhead-tooltip option.c2:checked{background:#f48cba !important;color:#282828 !important}
+.wowhead-tooltip .c2-alt,.wowhead-tooltip .c2-alt a{color:#f48cba !important}
+.wowhead-tooltip option.c2-alt:checked{background:#f48cba !important;color:#282828 !important}
+.wowhead-tooltip .c3,.wowhead-tooltip .c3 a{color:#aad372 !important}
+.wowhead-tooltip option.c3:checked{background:#aad372 !important;color:#282828 !important}
+.wowhead-tooltip .c3-alt,.wowhead-tooltip .c3-alt a{color:#aad372 !important}
+.wowhead-tooltip option.c3-alt:checked{background:#aad372 !important;color:#282828 !important}
+.wowhead-tooltip .c4,.wowhead-tooltip .c4 a{color:#fff468 !important}
+.wowhead-tooltip option.c4:checked{background:#fff468 !important;color:#282828 !important}
+.wowhead-tooltip .c4-alt,.wowhead-tooltip .c4-alt a{color:#fff468 !important}
+.wowhead-tooltip option.c4-alt:checked{background:#fff468 !important;color:#282828 !important}
+.wowhead-tooltip .c5,.wowhead-tooltip .c5 a{color:#fff !important}
+.wowhead-tooltip option.c5:checked{background:#fff !important;color:#282828 !important}
+.wowhead-tooltip .c5-alt,.wowhead-tooltip .c5-alt a{color:#fff !important}
+.wowhead-tooltip option.c5-alt:checked{background:#fff !important;color:#282828 !important}
+.wowhead-tooltip .c6,.wowhead-tooltip .c6 a{color:#c41e3a !important}
+.wowhead-tooltip option.c6:checked{background:#c41e3a !important;color:#282828 !important}
+.wowhead-tooltip .c6-alt,.wowhead-tooltip .c6-alt a{color:#c41e3a !important}
+.wowhead-tooltip option.c6-alt:checked{background:#c41e3a !important;color:#282828 !important}
+.wowhead-tooltip .c7,.wowhead-tooltip .c7 a{color:#0070dd !important}
+.wowhead-tooltip option.c7:checked{background:#0070dd !important;color:#282828 !important}
+.wowhead-tooltip .c7-alt,.wowhead-tooltip .c7-alt a{color:#0070dd !important}
+.wowhead-tooltip option.c7-alt:checked{background:#0070dd !important;color:#282828 !important}
+.wowhead-tooltip .c8,.wowhead-tooltip .c8 a{color:#3fc7eb !important}
+.wowhead-tooltip option.c8:checked{background:#3fc7eb !important;color:#282828 !important}
+.wowhead-tooltip .c8-alt,.wowhead-tooltip .c8-alt a{color:#3fc7eb !important}
+.wowhead-tooltip option.c8-alt:checked{background:#3fc7eb !important;color:#282828 !important}
+.wowhead-tooltip .c9,.wowhead-tooltip .c9 a{color:#8788ee !important}
+.wowhead-tooltip option.c9:checked{background:#8788ee !important;color:#282828 !important}
+.wowhead-tooltip .c9-alt,.wowhead-tooltip .c9-alt a{color:#8788ee !important}
+.wowhead-tooltip option.c9-alt:checked{background:#8788ee !important;color:#282828 !important}
+.wowhead-tooltip .c10,.wowhead-tooltip .c10 a{color:#00ff98 !important}
+.wowhead-tooltip option.c10:checked{background:#00ff98 !important;color:#282828 !important}
+.wowhead-tooltip .c10-alt,.wowhead-tooltip .c10-alt a{color:#00ff98 !important}
+.wowhead-tooltip option.c10-alt:checked{background:#00ff98 !important;color:#282828 !important}
+.wowhead-tooltip .c11,.wowhead-tooltip .c11 a{color:#ff7c0a !important}
+.wowhead-tooltip option.c11:checked{background:#ff7c0a !important;color:#282828 !important}
+.wowhead-tooltip .c11-alt,.wowhead-tooltip .c11-alt a{color:#ff7c0a !important}
+.wowhead-tooltip option.c11-alt:checked{background:#ff7c0a !important;color:#282828 !important}
+.wowhead-tooltip .c12,.wowhead-tooltip .c12 a{color:#a330c9 !important}
+.wowhead-tooltip option.c12:checked{background:#a330c9 !important;color:#282828 !important}
+.wowhead-tooltip .c12-alt,.wowhead-tooltip .c12-alt a{color:#a330c9 !important}
+.wowhead-tooltip option.c12-alt:checked{background:#a330c9 !important;color:#282828 !important}
+.wowhead-tooltip .c13,.wowhead-tooltip .c13 a{color:#33937f !important}
+.wowhead-tooltip option.c13:checked{background:#33937f !important;color:#282828 !important}
+.wowhead-tooltip .c13-alt,.wowhead-tooltip .c13-alt a{color:#33937f !important}
+.wowhead-tooltip option.c13-alt:checked{background:#33937f !important;color:#282828 !important}
+.wowhead-tooltip .iconsmall,.wowhead-tooltip .iconmedium,.wowhead-tooltip .iconlarge,.wowhead-tooltip .iconblizzard{font-family:"Open Sans",Arial,"Helvetica Neue",Helvetica,sans-serif;pointer-events:none;position:relative;z-index:0}
+.wowhead-tooltip .iconsmall a,.wowhead-tooltip .iconmedium a,.wowhead-tooltip .iconlarge a,.wowhead-tooltip .iconblizzard a{pointer-events:auto}
+.wowhead-tooltip span.iconsmall,.wowhead-tooltip span.iconmedium,.wowhead-tooltip span.iconlarge,.wowhead-tooltip span.iconblizzard{display:inline-block;vertical-align:middle}
+.wowhead-tooltip .iconsmall a:hover,.wowhead-tooltip .iconmedium a:hover,.wowhead-tooltip .iconlarge a:hover,.wowhead-tooltip .iconblizzard a:hover{background-position:0 0}
+.wowhead-tooltip .iconsmall ins,.wowhead-tooltip .iconmedium ins,.wowhead-tooltip .iconlarge ins,.wowhead-tooltip .iconblizzard ins{background-repeat:no-repeat;background-size:contain;display:block;position:absolute;z-index:5}
+.wowhead-tooltip .iconsmall del,.wowhead-tooltip .iconmedium del,.wowhead-tooltip .iconlarge del,.wowhead-tooltip .iconblizzard del{background-repeat:no-repeat;display:block;left:0;position:absolute;top:0;z-index:10}
+.wowhead-tooltip .iconsmall a,.wowhead-tooltip .iconmedium a,.wowhead-tooltip .iconlarge a,.wowhead-tooltip .iconblizzard a{display:block;left:3px;position:absolute;top:3px;z-index:20}
+.wowhead-tooltip .iconsmall{height:26px;width:26px}
+.wowhead-tooltip .iconsmall ins{height:18px;width:18px;left:4px;top:4px;border-radius:2px}
+.wowhead-tooltip .iconsmall del{height:26px;width:26px;background-image:url("https://wow.zamimg.com/images/Icon/small/border/default.png")}
+.wowhead-tooltip .iconsmall a{height:20px;width:20px;background:url("https://wow.zamimg.com/images/Icon/small/hilite/default.png") no-repeat 20px 0;border-radius:3px !important}
+.wowhead-tooltip .iconmedium{height:44px;width:44px}
+.wowhead-tooltip .iconmedium ins{height:36px;width:36px;left:4px;top:4px;border-radius:4px}
+.wowhead-tooltip .iconmedium del{height:44px;width:44px;background-image:url("https://wow.zamimg.com/images/Icon/medium/border/default.png")}
+.wowhead-tooltip .iconmedium a{height:38px;width:38px;background:url("https://wow.zamimg.com/images/Icon/medium/hilite/default.png") no-repeat 38px 0;border-radius:4px !important}
+.wowhead-tooltip .iconlarge{height:68px;width:68px}
+.wowhead-tooltip .iconlarge ins{height:56px;width:56px;left:6px;top:6px;border-radius:4px}
+.wowhead-tooltip .iconlarge del{height:68px;width:68px;background-image:url("https://wow.zamimg.com/images/Icon/large/border/default.png")}
+.wowhead-tooltip .iconlarge a{height:62px;width:62px;background:url("https://wow.zamimg.com/images/Icon/large/hilite/default.png") no-repeat 62px 0;border-radius:8px !important}
+.wowhead-tooltip .iconblizzard{height:76px;width:76px}
+.wowhead-tooltip .iconblizzard ins{height:64px;width:64px;left:6px;top:6px;background-position:center center;background-size:cover;border-radius:5px}
+.wowhead-tooltip .iconblizzard del{height:76px;width:76px;background-image:url("https://wow.zamimg.com/images/Icon/blizzard/border/default.png")}
+.wowhead-tooltip .iconblizzard a{height:70px;width:70px;background:url("https://wow.zamimg.com/images/Icon/large/hilite/default.png") no-repeat 70px 0;background-size:100% auto;border-radius:8px !important}
+.wowhead-tooltip .iconsmall[data-kind=diamond],.wowhead-tooltip .iconmedium[data-kind=diamond],.wowhead-tooltip .iconlarge[data-kind=diamond],.wowhead-tooltip .iconblizzard[data-kind=diamond]{border:2px solid #000;outline:2px solid #818181;box-shadow:none;margin:-1em .5em !important;overflow:hidden;transform:rotate(45deg)}
+.wowhead-tooltip .iconsmall[data-kind=diamond] ins,.wowhead-tooltip .iconmedium[data-kind=diamond] ins,.wowhead-tooltip .iconlarge[data-kind=diamond] ins,.wowhead-tooltip .iconblizzard[data-kind=diamond] ins{transform:rotate(-45deg)}
+.wowhead-tooltip .iconsmall[data-color=red][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=red][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=red][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=red][data-kind=modern] a:hover{box-shadow:0 0 0 2px red}
+.wowhead-tooltip .iconsmall[data-color=red] ins,.wowhead-tooltip .iconmedium[data-color=red] ins,.wowhead-tooltip .iconlarge[data-color=red] ins,.wowhead-tooltip .iconblizzard[data-color=red] ins{border-color:red}
+.wowhead-tooltip .iconsmall[data-color=orange][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=orange][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=orange][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=orange][data-kind=modern] a:hover{box-shadow:0 0 0 2px orange}
+.wowhead-tooltip .iconsmall[data-color=orange] ins,.wowhead-tooltip .iconmedium[data-color=orange] ins,.wowhead-tooltip .iconlarge[data-color=orange] ins,.wowhead-tooltip .iconblizzard[data-color=orange] ins{border-color:orange}
+.wowhead-tooltip .iconsmall[data-color=yellow][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=yellow][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=yellow][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=yellow][data-kind=modern] a:hover{box-shadow:0 0 0 2px #ff0}
+.wowhead-tooltip .iconsmall[data-color=yellow] ins,.wowhead-tooltip .iconmedium[data-color=yellow] ins,.wowhead-tooltip .iconlarge[data-color=yellow] ins,.wowhead-tooltip .iconblizzard[data-color=yellow] ins{border-color:#ff0}
+.wowhead-tooltip .iconsmall[data-color=green][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=green][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=green][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=green][data-kind=modern] a:hover{box-shadow:0 0 0 2px green}
+.wowhead-tooltip .iconsmall[data-color=green] ins,.wowhead-tooltip .iconmedium[data-color=green] ins,.wowhead-tooltip .iconlarge[data-color=green] ins,.wowhead-tooltip .iconblizzard[data-color=green] ins{border-color:green}
+.wowhead-tooltip .iconsmall[data-color=blue][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=blue][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=blue][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=blue][data-kind=modern] a:hover{box-shadow:0 0 0 2px blue}
+.wowhead-tooltip .iconsmall[data-color=blue] ins,.wowhead-tooltip .iconmedium[data-color=blue] ins,.wowhead-tooltip .iconlarge[data-color=blue] ins,.wowhead-tooltip .iconblizzard[data-color=blue] ins{border-color:blue}
+.wowhead-tooltip .iconsmall[data-color=cyan][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=cyan][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=cyan][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=cyan][data-kind=modern] a:hover{box-shadow:0 0 0 2px aqua}
+.wowhead-tooltip .iconsmall[data-color=cyan] ins,.wowhead-tooltip .iconmedium[data-color=cyan] ins,.wowhead-tooltip .iconlarge[data-color=cyan] ins,.wowhead-tooltip .iconblizzard[data-color=cyan] ins{border-color:aqua}
+.wowhead-tooltip .iconsmall[data-color=purple][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=purple][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=purple][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=purple][data-kind=modern] a:hover{box-shadow:0 0 0 2px purple}
+.wowhead-tooltip .iconsmall[data-color=purple] ins,.wowhead-tooltip .iconmedium[data-color=purple] ins,.wowhead-tooltip .iconlarge[data-color=purple] ins,.wowhead-tooltip .iconblizzard[data-color=purple] ins{border-color:purple}
+.wowhead-tooltip .iconsmall[data-color=white][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=white][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=white][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=white][data-kind=modern] a:hover{box-shadow:0 0 0 2px #fff}
+.wowhead-tooltip .iconsmall[data-color=white] ins,.wowhead-tooltip .iconmedium[data-color=white] ins,.wowhead-tooltip .iconlarge[data-color=white] ins,.wowhead-tooltip .iconblizzard[data-color=white] ins{border-color:#fff}
+.wowhead-tooltip .iconsmall[data-color=black][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=black][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=black][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=black][data-kind=modern] a:hover{box-shadow:0 0 0 2px #000}
+.wowhead-tooltip .iconsmall[data-color=black] ins,.wowhead-tooltip .iconmedium[data-color=black] ins,.wowhead-tooltip .iconlarge[data-color=black] ins,.wowhead-tooltip .iconblizzard[data-color=black] ins{border-color:#000}
+.wowhead-tooltip .iconsmall[data-color=brown][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=brown][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=brown][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=brown][data-kind=modern] a:hover{box-shadow:0 0 0 2px brown}
+.wowhead-tooltip .iconsmall[data-color=brown] ins,.wowhead-tooltip .iconmedium[data-color=brown] ins,.wowhead-tooltip .iconlarge[data-color=brown] ins,.wowhead-tooltip .iconblizzard[data-color=brown] ins{border-color:brown}
+.wowhead-tooltip .iconsmall[data-color=c1][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=c1][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=c1][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=c1][data-kind=modern] a:hover{box-shadow:0 0 0 2px #c69b6d}
+.wowhead-tooltip .iconsmall[data-color=c1] ins,.wowhead-tooltip .iconmedium[data-color=c1] ins,.wowhead-tooltip .iconlarge[data-color=c1] ins,.wowhead-tooltip .iconblizzard[data-color=c1] ins{border-color:#c69b6d}
+.wowhead-tooltip .iconsmall[data-color=c2][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=c2][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=c2][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=c2][data-kind=modern] a:hover{box-shadow:0 0 0 2px #f48cba}
+.wowhead-tooltip .iconsmall[data-color=c2] ins,.wowhead-tooltip .iconmedium[data-color=c2] ins,.wowhead-tooltip .iconlarge[data-color=c2] ins,.wowhead-tooltip .iconblizzard[data-color=c2] ins{border-color:#f48cba}
+.wowhead-tooltip .iconsmall[data-color=c3][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=c3][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=c3][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=c3][data-kind=modern] a:hover{box-shadow:0 0 0 2px #aad372}
+.wowhead-tooltip .iconsmall[data-color=c3] ins,.wowhead-tooltip .iconmedium[data-color=c3] ins,.wowhead-tooltip .iconlarge[data-color=c3] ins,.wowhead-tooltip .iconblizzard[data-color=c3] ins{border-color:#aad372}
+.wowhead-tooltip .iconsmall[data-color=c4][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=c4][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=c4][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=c4][data-kind=modern] a:hover{box-shadow:0 0 0 2px #fff468}
+.wowhead-tooltip .iconsmall[data-color=c4] ins,.wowhead-tooltip .iconmedium[data-color=c4] ins,.wowhead-tooltip .iconlarge[data-color=c4] ins,.wowhead-tooltip .iconblizzard[data-color=c4] ins{border-color:#fff468}
+.wowhead-tooltip .iconsmall[data-color=c5][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=c5][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=c5][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=c5][data-kind=modern] a:hover{box-shadow:0 0 0 2px #fff}
+.wowhead-tooltip .iconsmall[data-color=c5] ins,.wowhead-tooltip .iconmedium[data-color=c5] ins,.wowhead-tooltip .iconlarge[data-color=c5] ins,.wowhead-tooltip .iconblizzard[data-color=c5] ins{border-color:#fff}
+.wowhead-tooltip .iconsmall[data-color=c6][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=c6][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=c6][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=c6][data-kind=modern] a:hover{box-shadow:0 0 0 2px #c41e3a}
+.wowhead-tooltip .iconsmall[data-color=c6] ins,.wowhead-tooltip .iconmedium[data-color=c6] ins,.wowhead-tooltip .iconlarge[data-color=c6] ins,.wowhead-tooltip .iconblizzard[data-color=c6] ins{border-color:#c41e3a}
+.wowhead-tooltip .iconsmall[data-color=c7][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=c7][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=c7][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=c7][data-kind=modern] a:hover{box-shadow:0 0 0 2px #0070dd}
+.wowhead-tooltip .iconsmall[data-color=c7] ins,.wowhead-tooltip .iconmedium[data-color=c7] ins,.wowhead-tooltip .iconlarge[data-color=c7] ins,.wowhead-tooltip .iconblizzard[data-color=c7] ins{border-color:#0070dd}
+.wowhead-tooltip .iconsmall[data-color=c8][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=c8][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=c8][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=c8][data-kind=modern] a:hover{box-shadow:0 0 0 2px #3fc7eb}
+.wowhead-tooltip .iconsmall[data-color=c8] ins,.wowhead-tooltip .iconmedium[data-color=c8] ins,.wowhead-tooltip .iconlarge[data-color=c8] ins,.wowhead-tooltip .iconblizzard[data-color=c8] ins{border-color:#3fc7eb}
+.wowhead-tooltip .iconsmall[data-color=c9][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=c9][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=c9][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=c9][data-kind=modern] a:hover{box-shadow:0 0 0 2px #8788ee}
+.wowhead-tooltip .iconsmall[data-color=c9] ins,.wowhead-tooltip .iconmedium[data-color=c9] ins,.wowhead-tooltip .iconlarge[data-color=c9] ins,.wowhead-tooltip .iconblizzard[data-color=c9] ins{border-color:#8788ee}
+.wowhead-tooltip .iconsmall[data-color=c10][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=c10][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=c10][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=c10][data-kind=modern] a:hover{box-shadow:0 0 0 2px #00ff98}
+.wowhead-tooltip .iconsmall[data-color=c10] ins,.wowhead-tooltip .iconmedium[data-color=c10] ins,.wowhead-tooltip .iconlarge[data-color=c10] ins,.wowhead-tooltip .iconblizzard[data-color=c10] ins{border-color:#00ff98}
+.wowhead-tooltip .iconsmall[data-color=c11][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=c11][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=c11][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=c11][data-kind=modern] a:hover{box-shadow:0 0 0 2px #ff7c0a}
+.wowhead-tooltip .iconsmall[data-color=c11] ins,.wowhead-tooltip .iconmedium[data-color=c11] ins,.wowhead-tooltip .iconlarge[data-color=c11] ins,.wowhead-tooltip .iconblizzard[data-color=c11] ins{border-color:#ff7c0a}
+.wowhead-tooltip .iconsmall[data-color=c12][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=c12][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=c12][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=c12][data-kind=modern] a:hover{box-shadow:0 0 0 2px #a330c9}
+.wowhead-tooltip .iconsmall[data-color=c12] ins,.wowhead-tooltip .iconmedium[data-color=c12] ins,.wowhead-tooltip .iconlarge[data-color=c12] ins,.wowhead-tooltip .iconblizzard[data-color=c12] ins{border-color:#a330c9}
+.wowhead-tooltip .iconsmall[data-color=c13][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=c13][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=c13][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=c13][data-kind=modern] a:hover{box-shadow:0 0 0 2px #33937f}
+.wowhead-tooltip .iconsmall[data-color=c13] ins,.wowhead-tooltip .iconmedium[data-color=c13] ins,.wowhead-tooltip .iconlarge[data-color=c13] ins,.wowhead-tooltip .iconblizzard[data-color=c13] ins{border-color:#33937f}
+.wowhead-tooltip .iconsmall[data-color=q][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=q][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=q][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=q][data-kind=modern] a:hover{box-shadow:0 0 0 2px #ffd100}
+.wowhead-tooltip .iconsmall[data-color=q] ins,.wowhead-tooltip .iconmedium[data-color=q] ins,.wowhead-tooltip .iconlarge[data-color=q] ins,.wowhead-tooltip .iconblizzard[data-color=q] ins{border-color:#ffd100}
+.wowhead-tooltip .iconsmall[data-color=q0][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=q0][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=q0][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=q0][data-kind=modern] a:hover{box-shadow:0 0 0 2px #9d9d9d}
+.wowhead-tooltip .iconsmall[data-color=q0] ins,.wowhead-tooltip .iconmedium[data-color=q0] ins,.wowhead-tooltip .iconlarge[data-color=q0] ins,.wowhead-tooltip .iconblizzard[data-color=q0] ins{border-color:#9d9d9d}
+.wowhead-tooltip .iconsmall[data-color=q1][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=q1][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=q1][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=q1][data-kind=modern] a:hover{box-shadow:0 0 0 2px #fff}
+.wowhead-tooltip .iconsmall[data-color=q1] ins,.wowhead-tooltip .iconmedium[data-color=q1] ins,.wowhead-tooltip .iconlarge[data-color=q1] ins,.wowhead-tooltip .iconblizzard[data-color=q1] ins{border-color:#fff}
+.wowhead-tooltip .iconsmall[data-color=q2][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=q2][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=q2][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=q2][data-kind=modern] a:hover{box-shadow:0 0 0 2px #1eff00}
+.wowhead-tooltip .iconsmall[data-color=q2] ins,.wowhead-tooltip .iconmedium[data-color=q2] ins,.wowhead-tooltip .iconlarge[data-color=q2] ins,.wowhead-tooltip .iconblizzard[data-color=q2] ins{border-color:#1eff00}
+.wowhead-tooltip .iconsmall[data-color=q3][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=q3][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=q3][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=q3][data-kind=modern] a:hover{box-shadow:0 0 0 2px #0070dd}
+.wowhead-tooltip .iconsmall[data-color=q3] ins,.wowhead-tooltip .iconmedium[data-color=q3] ins,.wowhead-tooltip .iconlarge[data-color=q3] ins,.wowhead-tooltip .iconblizzard[data-color=q3] ins{border-color:#0070dd}
+.wowhead-tooltip .iconsmall[data-color=q4][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=q4][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=q4][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=q4][data-kind=modern] a:hover{box-shadow:0 0 0 2px #a335ee}
+.wowhead-tooltip .iconsmall[data-color=q4] ins,.wowhead-tooltip .iconmedium[data-color=q4] ins,.wowhead-tooltip .iconlarge[data-color=q4] ins,.wowhead-tooltip .iconblizzard[data-color=q4] ins{border-color:#a335ee}
+.wowhead-tooltip .iconsmall[data-color=q5][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=q5][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=q5][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=q5][data-kind=modern] a:hover{box-shadow:0 0 0 2px #ff8000}
+.wowhead-tooltip .iconsmall[data-color=q5] ins,.wowhead-tooltip .iconmedium[data-color=q5] ins,.wowhead-tooltip .iconlarge[data-color=q5] ins,.wowhead-tooltip .iconblizzard[data-color=q5] ins{border-color:#ff8000}
+.wowhead-tooltip .iconsmall[data-color=q6][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=q6][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=q6][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=q6][data-kind=modern] a:hover{box-shadow:0 0 0 2px #e5cc80}
+.wowhead-tooltip .iconsmall[data-color=q6] ins,.wowhead-tooltip .iconmedium[data-color=q6] ins,.wowhead-tooltip .iconlarge[data-color=q6] ins,.wowhead-tooltip .iconblizzard[data-color=q6] ins{border-color:#e5cc80}
+.wowhead-tooltip .iconsmall[data-color=q7][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=q7][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=q7][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=q7][data-kind=modern] a:hover{box-shadow:0 0 0 2px #0cf}
+.wowhead-tooltip .iconsmall[data-color=q7] ins,.wowhead-tooltip .iconmedium[data-color=q7] ins,.wowhead-tooltip .iconlarge[data-color=q7] ins,.wowhead-tooltip .iconblizzard[data-color=q7] ins{border-color:#0cf}
+.wowhead-tooltip .iconsmall[data-color=q8][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=q8][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=q8][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=q8][data-kind=modern] a:hover{box-shadow:0 0 0 2px #0cf}
+.wowhead-tooltip .iconsmall[data-color=q8] ins,.wowhead-tooltip .iconmedium[data-color=q8] ins,.wowhead-tooltip .iconlarge[data-color=q8] ins,.wowhead-tooltip .iconblizzard[data-color=q8] ins{border-color:#0cf}
+.wowhead-tooltip .iconsmall[data-color=q9][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=q9][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=q9][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=q9][data-kind=modern] a:hover{box-shadow:0 0 0 2px #71d5ff}
+.wowhead-tooltip .iconsmall[data-color=q9] ins,.wowhead-tooltip .iconmedium[data-color=q9] ins,.wowhead-tooltip .iconlarge[data-color=q9] ins,.wowhead-tooltip .iconblizzard[data-color=q9] ins{border-color:#71d5ff}
+.wowhead-tooltip .iconsmall[data-color=q10][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=q10][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=q10][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=q10][data-kind=modern] a:hover{box-shadow:0 0 0 2px #ff4040}
+.wowhead-tooltip .iconsmall[data-color=q10] ins,.wowhead-tooltip .iconmedium[data-color=q10] ins,.wowhead-tooltip .iconlarge[data-color=q10] ins,.wowhead-tooltip .iconblizzard[data-color=q10] ins{border-color:#ff4040}
+.wowhead-tooltip .iconsmall[data-color=q13][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=q13][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=q13][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=q13][data-kind=modern] a:hover{box-shadow:0 0 0 2px #ffff98}
+.wowhead-tooltip .iconsmall[data-color=q13] ins,.wowhead-tooltip .iconmedium[data-color=q13] ins,.wowhead-tooltip .iconlarge[data-color=q13] ins,.wowhead-tooltip .iconblizzard[data-color=q13] ins{border-color:#ffff98}
+.wowhead-tooltip .iconsmall[data-color=q14][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=q14][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=q14][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=q14][data-kind=modern] a:hover{box-shadow:0 0 0 2px #8788ee}
+.wowhead-tooltip .iconsmall[data-color=q14] ins,.wowhead-tooltip .iconmedium[data-color=q14] ins,.wowhead-tooltip .iconlarge[data-color=q14] ins,.wowhead-tooltip .iconblizzard[data-color=q14] ins{border-color:#8788ee}
+.wowhead-tooltip .iconsmall[data-color=r1][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=r1][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=r1][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=r1][data-kind=modern] a:hover{box-shadow:0 0 0 2px #ff8040}
+.wowhead-tooltip .iconsmall[data-color=r1] ins,.wowhead-tooltip .iconmedium[data-color=r1] ins,.wowhead-tooltip .iconlarge[data-color=r1] ins,.wowhead-tooltip .iconblizzard[data-color=r1] ins{border-color:#ff8040}
+.wowhead-tooltip .iconsmall[data-color=r2][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=r2][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=r2][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=r2][data-kind=modern] a:hover{box-shadow:0 0 0 2px #ff0}
+.wowhead-tooltip .iconsmall[data-color=r2] ins,.wowhead-tooltip .iconmedium[data-color=r2] ins,.wowhead-tooltip .iconlarge[data-color=r2] ins,.wowhead-tooltip .iconblizzard[data-color=r2] ins{border-color:#ff0}
+.wowhead-tooltip .iconsmall[data-color=r3][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=r3][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=r3][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=r3][data-kind=modern] a:hover{box-shadow:0 0 0 2px #40bf40}
+.wowhead-tooltip .iconsmall[data-color=r3] ins,.wowhead-tooltip .iconmedium[data-color=r3] ins,.wowhead-tooltip .iconlarge[data-color=r3] ins,.wowhead-tooltip .iconblizzard[data-color=r3] ins{border-color:#40bf40}
+.wowhead-tooltip .iconsmall[data-color=r4][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=r4][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=r4][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=r4][data-kind=modern] a:hover{box-shadow:0 0 0 2px gray}
+.wowhead-tooltip .iconsmall[data-color=r4] ins,.wowhead-tooltip .iconmedium[data-color=r4] ins,.wowhead-tooltip .iconlarge[data-color=r4] ins,.wowhead-tooltip .iconblizzard[data-color=r4] ins{border-color:gray}
+.wowhead-tooltip .iconsmall[data-color=gem1][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=gem1][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=gem1][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=gem1][data-kind=modern] a:hover{box-shadow:0 0 0 2px #9d9d9d}
+.wowhead-tooltip .iconsmall[data-color=gem1] ins,.wowhead-tooltip .iconmedium[data-color=gem1] ins,.wowhead-tooltip .iconlarge[data-color=gem1] ins,.wowhead-tooltip .iconblizzard[data-color=gem1] ins{border-color:#9d9d9d}
+.wowhead-tooltip .iconsmall[data-color=gem2][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=gem2][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=gem2][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=gem2][data-kind=modern] a:hover{box-shadow:0 0 0 2px #e60c0b}
+.wowhead-tooltip .iconsmall[data-color=gem2] ins,.wowhead-tooltip .iconmedium[data-color=gem2] ins,.wowhead-tooltip .iconlarge[data-color=gem2] ins,.wowhead-tooltip .iconblizzard[data-color=gem2] ins{border-color:#e60c0b}
+.wowhead-tooltip .iconsmall[data-color=gem4][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=gem4][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=gem4][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=gem4][data-kind=modern] a:hover{box-shadow:0 0 0 2px #ffff35}
+.wowhead-tooltip .iconsmall[data-color=gem4] ins,.wowhead-tooltip .iconmedium[data-color=gem4] ins,.wowhead-tooltip .iconlarge[data-color=gem4] ins,.wowhead-tooltip .iconblizzard[data-color=gem4] ins{border-color:#ffff35}
+.wowhead-tooltip .iconsmall[data-color=gem6][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=gem6][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=gem6][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=gem6][data-kind=modern] a:hover{box-shadow:0 0 0 2px #f48905}
+.wowhead-tooltip .iconsmall[data-color=gem6] ins,.wowhead-tooltip .iconmedium[data-color=gem6] ins,.wowhead-tooltip .iconlarge[data-color=gem6] ins,.wowhead-tooltip .iconblizzard[data-color=gem6] ins{border-color:#f48905}
+.wowhead-tooltip .iconsmall[data-color=gem8][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=gem8][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=gem8][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=gem8][data-kind=modern] a:hover{box-shadow:0 0 0 2px #295df1}
+.wowhead-tooltip .iconsmall[data-color=gem8] ins,.wowhead-tooltip .iconmedium[data-color=gem8] ins,.wowhead-tooltip .iconlarge[data-color=gem8] ins,.wowhead-tooltip .iconblizzard[data-color=gem8] ins{border-color:#295df1}
+.wowhead-tooltip .iconsmall[data-color=gem10][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=gem10][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=gem10][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=gem10][data-kind=modern] a:hover{box-shadow:0 0 0 2px #b957fc}
+.wowhead-tooltip .iconsmall[data-color=gem10] ins,.wowhead-tooltip .iconmedium[data-color=gem10] ins,.wowhead-tooltip .iconlarge[data-color=gem10] ins,.wowhead-tooltip .iconblizzard[data-color=gem10] ins{border-color:#b957fc}
+.wowhead-tooltip .iconsmall[data-color=gem12][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=gem12][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=gem12][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=gem12][data-kind=modern] a:hover{box-shadow:0 0 0 2px #22c516}
+.wowhead-tooltip .iconsmall[data-color=gem12] ins,.wowhead-tooltip .iconmedium[data-color=gem12] ins,.wowhead-tooltip .iconlarge[data-color=gem12] ins,.wowhead-tooltip .iconblizzard[data-color=gem12] ins{border-color:#22c516}
+.wowhead-tooltip .iconsmall[data-color=gem14][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=gem14][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=gem14][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=gem14][data-kind=modern] a:hover{box-shadow:0 0 0 2px #fff}
+.wowhead-tooltip .iconsmall[data-color=gem14] ins,.wowhead-tooltip .iconmedium[data-color=gem14] ins,.wowhead-tooltip .iconlarge[data-color=gem14] ins,.wowhead-tooltip .iconblizzard[data-color=gem14] ins{border-color:#fff}
+.wowhead-tooltip .iconsmall[data-color=rep-exalted][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=rep-exalted][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=rep-exalted][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=rep-exalted][data-kind=modern] a:hover{box-shadow:0 0 0 2px aqua}
+.wowhead-tooltip .iconsmall[data-color=rep-exalted] ins,.wowhead-tooltip .iconmedium[data-color=rep-exalted] ins,.wowhead-tooltip .iconlarge[data-color=rep-exalted] ins,.wowhead-tooltip .iconblizzard[data-color=rep-exalted] ins{border-color:aqua}
+.wowhead-tooltip .iconsmall[data-color=rep-revered][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=rep-revered][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=rep-revered][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=rep-revered][data-kind=modern] a:hover{box-shadow:0 0 0 2px #0fc}
+.wowhead-tooltip .iconsmall[data-color=rep-revered] ins,.wowhead-tooltip .iconmedium[data-color=rep-revered] ins,.wowhead-tooltip .iconlarge[data-color=rep-revered] ins,.wowhead-tooltip .iconblizzard[data-color=rep-revered] ins{border-color:#0fc}
+.wowhead-tooltip .iconsmall[data-color=rep-honored][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=rep-honored][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=rep-honored][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=rep-honored][data-kind=modern] a:hover{box-shadow:0 0 0 2px #0f8}
+.wowhead-tooltip .iconsmall[data-color=rep-honored] ins,.wowhead-tooltip .iconmedium[data-color=rep-honored] ins,.wowhead-tooltip .iconlarge[data-color=rep-honored] ins,.wowhead-tooltip .iconblizzard[data-color=rep-honored] ins{border-color:#0f8}
+.wowhead-tooltip .iconsmall[data-color=rep-friendly][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=rep-friendly][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=rep-friendly][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=rep-friendly][data-kind=modern] a:hover{box-shadow:0 0 0 2px lime}
+.wowhead-tooltip .iconsmall[data-color=rep-friendly] ins,.wowhead-tooltip .iconmedium[data-color=rep-friendly] ins,.wowhead-tooltip .iconlarge[data-color=rep-friendly] ins,.wowhead-tooltip .iconblizzard[data-color=rep-friendly] ins{border-color:lime}
+.wowhead-tooltip .iconsmall[data-color=rep-neutral][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=rep-neutral][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=rep-neutral][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=rep-neutral][data-kind=modern] a:hover{box-shadow:0 0 0 2px #ff0}
+.wowhead-tooltip .iconsmall[data-color=rep-neutral] ins,.wowhead-tooltip .iconmedium[data-color=rep-neutral] ins,.wowhead-tooltip .iconlarge[data-color=rep-neutral] ins,.wowhead-tooltip .iconblizzard[data-color=rep-neutral] ins{border-color:#ff0}
+.wowhead-tooltip .iconsmall[data-color=rep-unfriendly][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=rep-unfriendly][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=rep-unfriendly][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=rep-unfriendly][data-kind=modern] a:hover{box-shadow:0 0 0 2px #e62}
+.wowhead-tooltip .iconsmall[data-color=rep-unfriendly] ins,.wowhead-tooltip .iconmedium[data-color=rep-unfriendly] ins,.wowhead-tooltip .iconlarge[data-color=rep-unfriendly] ins,.wowhead-tooltip .iconblizzard[data-color=rep-unfriendly] ins{border-color:#e62}
+.wowhead-tooltip .iconsmall[data-color=rep-hostile][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=rep-hostile][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=rep-hostile][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=rep-hostile][data-kind=modern] a:hover{box-shadow:0 0 0 2px #f44}
+.wowhead-tooltip .iconsmall[data-color=rep-hostile] ins,.wowhead-tooltip .iconmedium[data-color=rep-hostile] ins,.wowhead-tooltip .iconlarge[data-color=rep-hostile] ins,.wowhead-tooltip .iconblizzard[data-color=rep-hostile] ins{border-color:#f44}
+.wowhead-tooltip .iconsmall[data-color=rep-hated][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=rep-hated][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=rep-hated][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=rep-hated][data-kind=modern] a:hover{box-shadow:0 0 0 2px red}
+.wowhead-tooltip .iconsmall[data-color=rep-hated] ins,.wowhead-tooltip .iconmedium[data-color=rep-hated] ins,.wowhead-tooltip .iconlarge[data-color=rep-hated] ins,.wowhead-tooltip .iconblizzard[data-color=rep-hated] ins{border-color:red}
+.wowhead-tooltip .iconsmall[data-color=covenant-kyrian][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=covenant-kyrian][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=covenant-kyrian][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=covenant-kyrian][data-kind=modern] a:hover{box-shadow:0 0 0 2px #3fc7eb}
+.wowhead-tooltip .iconsmall[data-color=covenant-kyrian] ins,.wowhead-tooltip .iconmedium[data-color=covenant-kyrian] ins,.wowhead-tooltip .iconlarge[data-color=covenant-kyrian] ins,.wowhead-tooltip .iconblizzard[data-color=covenant-kyrian] ins{border-color:#3fc7eb}
+.wowhead-tooltip .iconsmall[data-color=covenant-necrolord][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=covenant-necrolord][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=covenant-necrolord][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=covenant-necrolord][data-kind=modern] a:hover{box-shadow:0 0 0 2px #40bf40}
+.wowhead-tooltip .iconsmall[data-color=covenant-necrolord] ins,.wowhead-tooltip .iconmedium[data-color=covenant-necrolord] ins,.wowhead-tooltip .iconlarge[data-color=covenant-necrolord] ins,.wowhead-tooltip .iconblizzard[data-color=covenant-necrolord] ins{border-color:#40bf40}
+.wowhead-tooltip .iconsmall[data-color=covenant-night-fae][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=covenant-night-fae][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=covenant-night-fae][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=covenant-night-fae][data-kind=modern] a:hover{box-shadow:0 0 0 2px #a330c9}
+.wowhead-tooltip .iconsmall[data-color=covenant-night-fae] ins,.wowhead-tooltip .iconmedium[data-color=covenant-night-fae] ins,.wowhead-tooltip .iconlarge[data-color=covenant-night-fae] ins,.wowhead-tooltip .iconblizzard[data-color=covenant-night-fae] ins{border-color:#a330c9}
+.wowhead-tooltip .iconsmall[data-color=covenant-venthyr][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=covenant-venthyr][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=covenant-venthyr][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=covenant-venthyr][data-kind=modern] a:hover{box-shadow:0 0 0 2px #ff4040}
+.wowhead-tooltip .iconsmall[data-color=covenant-venthyr] ins,.wowhead-tooltip .iconmedium[data-color=covenant-venthyr] ins,.wowhead-tooltip .iconlarge[data-color=covenant-venthyr] ins,.wowhead-tooltip .iconblizzard[data-color=covenant-venthyr] ins{border-color:#ff4040}
+.wowhead-tooltip .iconsmall[data-color=blizzard-blue][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=blizzard-blue][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=blizzard-blue][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=blizzard-blue][data-kind=modern] a:hover{box-shadow:0 0 0 2px #00c0ff}
+.wowhead-tooltip .iconsmall[data-color=blizzard-blue] ins,.wowhead-tooltip .iconmedium[data-color=blizzard-blue] ins,.wowhead-tooltip .iconlarge[data-color=blizzard-blue] ins,.wowhead-tooltip .iconblizzard[data-color=blizzard-blue] ins{border-color:#00c0ff}
+.wowhead-tooltip .iconsmall[data-color=fanbyte-apricot][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=fanbyte-apricot][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=fanbyte-apricot][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=fanbyte-apricot][data-kind=modern] a:hover{box-shadow:0 0 0 2px #ea4c41}
+.wowhead-tooltip .iconsmall[data-color=fanbyte-apricot] ins,.wowhead-tooltip .iconmedium[data-color=fanbyte-apricot] ins,.wowhead-tooltip .iconlarge[data-color=fanbyte-apricot] ins,.wowhead-tooltip .iconblizzard[data-color=fanbyte-apricot] ins{border-color:#ea4c41}
+.wowhead-tooltip .iconsmall[data-color=wowhead-gray-4][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=wowhead-gray-4][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=wowhead-gray-4][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=wowhead-gray-4][data-kind=modern] a:hover{box-shadow:0 0 0 2px #444}
+.wowhead-tooltip .iconsmall[data-color=wowhead-gray-4] ins,.wowhead-tooltip .iconmedium[data-color=wowhead-gray-4] ins,.wowhead-tooltip .iconlarge[data-color=wowhead-gray-4] ins,.wowhead-tooltip .iconblizzard[data-color=wowhead-gray-4] ins{border-color:#444}
+.wowhead-tooltip .iconsmall[data-color=wowhead-red][data-kind=modern] a:hover,.wowhead-tooltip .iconmedium[data-color=wowhead-red][data-kind=modern] a:hover,.wowhead-tooltip .iconlarge[data-color=wowhead-red][data-kind=modern] a:hover,.wowhead-tooltip .iconblizzard[data-color=wowhead-red][data-kind=modern] a:hover{box-shadow:0 0 0 2px #a71a19}
+.wowhead-tooltip .iconsmall[data-color=wowhead-red] ins,.wowhead-tooltip .iconmedium[data-color=wowhead-red] ins,.wowhead-tooltip .iconlarge[data-color=wowhead-red] ins,.wowhead-tooltip .iconblizzard[data-color=wowhead-red] ins{border-color:#a71a19}
+.wowhead-tooltip .icontiny{background:left center no-repeat}
+.wowhead-tooltip .icontinyr{padding-right:18px !important;background:right center no-repeat}
+.wowhead-tooltip .icontinyl{padding-left:18px !important;background:left center no-repeat}
+.wowhead-tooltip img.icontiny,.wowhead-tooltip img.icontinyl,.wowhead-tooltip img.icontinyr{vertical-align:middle}
+.wowhead-tooltip a:hover img.icontiny,.wowhead-tooltip a:hover img.icontinyl,.wowhead-tooltip a:hover img.icontinyr,.wowhead-tooltip a:hover .icontiny img,.wowhead-tooltip a:hover .icontinyl img,.wowhead-tooltip a:hover .icontinyr img{filter:brightness(1.35)}
+.wowhead-tooltip a.icontiny:hover img,.wowhead-tooltip a.icontinyl:hover img,.wowhead-tooltip a.icontinyr:hover img{filter:brightness(1.35)}
+.wowhead-tooltip span.icontiny,.wowhead-tooltip span.icontinyl,.wowhead-tooltip span.icontinyr{background:left center no-repeat;padding-left:18px !important}
+.wowhead-tooltip .moneygold,.wowhead-tooltip .moneysilver,.wowhead-tooltip .moneycopper,.wowhead-tooltip .moneyitem,.wowhead-tooltip .moneyachievement,.wowhead-tooltip .moneysocketmeta,.wowhead-tooltip .moneysocketred,.wowhead-tooltip .moneysocketyellow,.wowhead-tooltip .moneysocketblue,.wowhead-tooltip .moneysocketprismatic{background:no-repeat right center;color:#fff;display:inline-block}
+.wowhead-tooltip .moneygold,.wowhead-tooltip .moneysilver,.wowhead-tooltip .moneycopper,.wowhead-tooltip .moneyitem,.wowhead-tooltip .moneyachievement,.wowhead-tooltip .moneysocketmeta,.wowhead-tooltip .moneysocketred,.wowhead-tooltip .moneysocketyellow,.wowhead-tooltip .moneysocketblue,.wowhead-tooltip .moneysocketprismatic{color:#fff}
+.wowhead-tooltip .moneyitem{padding-right:18px}
+.wowhead-tooltip .moneygold{padding-right:15px;background-image:url("https://wow.zamimg.com/images/icons/money-gold.gif")}
+.wowhead-tooltip .moneysilver{padding-right:15px;background-image:url("https://wow.zamimg.com/images/icons/money-silver.gif")}
+.wowhead-tooltip .moneycopper{padding-right:15px;background-image:url("https://wow.zamimg.com/images/icons/money-copper.gif")}
+.wowhead-tooltip .moneyachievement{padding-right:13px;background-image:url("https://wow.zamimg.com/images/icons/achievement.gif")}
+.wowhead-tooltip .moneysocketmeta{padding-right:18px;background-image:url("https://wow.zamimg.com/images/icons/socket-meta.gif")}
+.wowhead-tooltip .moneysocketred{padding-right:18px;background-image:url("https://wow.zamimg.com/images/icons/socket-red.gif")}
+.wowhead-tooltip .moneysocketyellow{padding-right:18px;background-image:url("https://wow.zamimg.com/images/icons/socket-yellow.gif")}
+.wowhead-tooltip .moneysocketblue{padding-right:18px;background-image:url("https://wow.zamimg.com/images/icons/socket-blue.gif")}
+.wowhead-tooltip .moneysocketprismatic{padding-right:18px;background-image:url("https://wow.zamimg.com/images/icons/socket-prismatic.gif")}
+.wowhead-tooltip a.moneyitem,.wowhead-tooltip a.moneyachievement,.wowhead-tooltip a.moneysocketmeta,.wowhead-tooltip a.moneysocketred,.wowhead-tooltip a.moneysocketyellow,.wowhead-tooltip a.moneysocketblue,.wowhead-tooltip a.moneysocketprismatic{border-bottom:1px solid rgba(0,0,0,0);color:#fff !important;text-decoration:none !important}
+.wowhead-tooltip a.moneyitem,.wowhead-tooltip a.moneyachievement,.wowhead-tooltip a.moneysocketmeta,.wowhead-tooltip a.moneysocketred,.wowhead-tooltip a.moneysocketyellow,.wowhead-tooltip a.moneysocketblue,.wowhead-tooltip a.moneysocketprismatic{color:#fff !important}
+.wowhead-tooltip a.moneyitem:hover,.wowhead-tooltip a.moneyachievement:hover,.wowhead-tooltip a.moneysocketmeta:hover,.wowhead-tooltip a.moneysocketred:hover,.wowhead-tooltip a.moneysocketyellow:hover,.wowhead-tooltip a.moneysocketblue:hover,.wowhead-tooltip a.moneysocketprismatic:hover{border-bottom:1px solid #fff}
+.wowhead-tooltip a.moneyitem:hover,.wowhead-tooltip a.moneyachievement:hover,.wowhead-tooltip a.moneysocketmeta:hover,.wowhead-tooltip a.moneysocketred:hover,.wowhead-tooltip a.moneysocketyellow:hover,.wowhead-tooltip a.moneysocketblue:hover,.wowhead-tooltip a.moneysocketprismatic:hover{border-bottom:1px solid #fff}
+.wowhead-tooltip a span.moneyitem,.wowhead-tooltip a span.moneyachievement,.wowhead-tooltip a span.moneysocketmeta,.wowhead-tooltip a span.moneysocketred,.wowhead-tooltip a span.moneysocketyellow,.wowhead-tooltip a span.moneysocketblue,.wowhead-tooltip a span.moneysocketprismatic{color:#fff}
+.wowhead-tooltip a span.moneyitem,.wowhead-tooltip a span.moneyachievement,.wowhead-tooltip a span.moneysocketmeta,.wowhead-tooltip a span.moneysocketred,.wowhead-tooltip a span.moneysocketyellow,.wowhead-tooltip a span.moneysocketblue,.wowhead-tooltip a span.moneysocketprismatic{color:#fff}
+.wowhead-tooltip .socket-relic-holy,.wowhead-tooltip .socket-relic-storm,.wowhead-tooltip .socket-relic-life,.wowhead-tooltip .socket-relic-water,.wowhead-tooltip .socket-relic-fire,.wowhead-tooltip .socket-relic-frost,.wowhead-tooltip .socket-relic-shadow,.wowhead-tooltip .socket-relic-iron,.wowhead-tooltip .socket-relic-fel,.wowhead-tooltip .socket-relic-arcane,.wowhead-tooltip .socket-relic-blood,.wowhead-tooltip .socket-fiber,.wowhead-tooltip .socket-singing-wind,.wowhead-tooltip .socket-singing-sea,.wowhead-tooltip .socket-singing-thunder,.wowhead-tooltip .socket-fragrance,.wowhead-tooltip .socket-tinker,.wowhead-tooltip .socket-primordial,.wowhead-tooltip .socket-hydraulic,.wowhead-tooltip .socket-domination,.wowhead-tooltip .socket-cogwheel,.wowhead-tooltip .socket-prismatic,.wowhead-tooltip .socket-blue,.wowhead-tooltip .socket-yellow,.wowhead-tooltip .socket-red,.wowhead-tooltip .socket-meta{padding-left:19px;background-position:left center;background-repeat:no-repeat}
+.wowhead-tooltip .socket-meta{background-image:url("https://wow.zamimg.com/images/icons/socket-meta.gif")}
+.wowhead-tooltip .socket-red{background-image:url("https://wow.zamimg.com/images/icons/socket-red.gif")}
+.wowhead-tooltip .socket-yellow{background-image:url("https://wow.zamimg.com/images/icons/socket-yellow.gif")}
+.wowhead-tooltip .socket-blue{background-image:url("https://wow.zamimg.com/images/icons/socket-blue.gif")}
+.wowhead-tooltip .socket-prismatic{background-image:url("https://wow.zamimg.com/images/icons/socket-prismatic.gif")}
+.wowhead-tooltip .socket-cogwheel{background-image:url("https://wow.zamimg.com/images/icons/socket-cogwheel.gif")}
+.wowhead-tooltip .socket-domination{background-image:url("https://wow.zamimg.com/images/icons/socket-domination.gif")}
+.wowhead-tooltip .socket-hydraulic{background-image:url("https://wow.zamimg.com/images/icons/socket-hydraulic.gif")}
+.wowhead-tooltip .socket-primordial{background-image:url("https://wow.zamimg.com/images/icons/socket-primordial.gif")}
+.wowhead-tooltip .socket-tinker{background-image:url("https://wow.zamimg.com/images/icons/socket-tinker.gif")}
+.wowhead-tooltip .socket-fragrance{background-image:url("https://wow.zamimg.com/images/icons/socket-blank.gif")}
+.wowhead-tooltip .socket-singing-thunder{background-image:url("https://wow.zamimg.com/images/icons/socket-singing-thunder.gif")}
+.wowhead-tooltip .socket-singing-sea{background-image:url("https://wow.zamimg.com/images/icons/socket-singing-sea.gif")}
+.wowhead-tooltip .socket-singing-wind{background-image:url("https://wow.zamimg.com/images/icons/socket-singing-wind.gif")}
+.wowhead-tooltip .socket-fiber{background-image:url("https://wow.zamimg.com/images/icons/socket-blank.gif")}
+.wowhead-tooltip .socket-relic-blood{background-image:url("https://wow.zamimg.com/images/icons/relic-blood.png")}
+.wowhead-tooltip .socket-relic-arcane{background-image:url("https://wow.zamimg.com/images/icons/relic-arcane.png")}
+.wowhead-tooltip .socket-relic-fel{background-image:url("https://wow.zamimg.com/images/icons/relic-fel.png")}
+.wowhead-tooltip .socket-relic-iron{background-image:url("https://wow.zamimg.com/images/icons/relic-iron.png")}
+.wowhead-tooltip .socket-relic-shadow{background-image:url("https://wow.zamimg.com/images/icons/relic-shadow.png")}
+.wowhead-tooltip .socket-relic-frost{background-image:url("https://wow.zamimg.com/images/icons/relic-frost.png")}
+.wowhead-tooltip .socket-relic-fire{background-image:url("https://wow.zamimg.com/images/icons/relic-fire.png")}
+.wowhead-tooltip .socket-relic-water{background-image:url("https://wow.zamimg.com/images/icons/relic-water.png")}
+.wowhead-tooltip .socket-relic-life{background-image:url("https://wow.zamimg.com/images/icons/relic-life.png")}
+.wowhead-tooltip .socket-relic-storm{background-image:url("https://wow.zamimg.com/images/icons/relic-storm.png")}
+.wowhead-tooltip .socket-relic-holy{background-image:url("https://wow.zamimg.com/images/icons/relic-holy.png")}
+.wowhead-tooltip-screen-close{background:#933 url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' height='100%' width='100%'><line x1='30%' y1='30%' x2='70%' y2='70%' style='stroke:rgb(255, 255, 255);stroke-width:7.5%' /><line x1='70%' y1='30%' x2='30%' y2='70%' style='stroke:rgb(255, 255, 255);stroke-width:7.5%' /></svg>") center no-repeat;border-radius:999px !important;height:39px;line-height:0;position:absolute;right:7.02px;top:7.02px;width:39px;z-index:100;right:7px;top:4px}
+.wowhead-tooltip-screen{background:rgba(0,0,0,.65);box-shadow:inset 0 0 200px #000;inset:0;position:fixed;z-index:2147483647}
+.wowhead-tooltip-screen-inner-wrapper{bottom:60px;left:0;overflow-y:auto;position:absolute;right:0;top:0;z-index:2}
+.wowhead-tooltip-screen-inner{align-content:center;align-items:center;box-sizing:border-box;display:flex;flex-direction:column;flex-wrap:nowrap;justify-content:center;min-height:100%;padding:45px 5px 0}
+.wowhead-tooltip-screen-inner .wowhead-tooltip{display:none;margin:0 auto;max-width:320px;position:static !important;width:auto !important}
+.wowhead-tooltip-screen-inner .wowhead-tooltip[data-visible=yes]{display:block}
+.wowhead-tooltip-screen-inner .wowhead-tooltip>table>tbody>tr>td>table{white-space:normal !important}
+.wowhead-tooltip-screen-inner .wowhead-tooltip .screenshot{background-position:center;display:block;height:250px;margin:5px 2px;position:static;width:auto}
+.wowhead-tooltip-screen-inner-box{position:relative}
+.wowhead-tooltip-screen-inner-box .wowhead-tooltip .wowhead-touch-tooltip-closer{display:none}
+.wowhead-tooltip-screen-inner-box .wowhead-tooltip .whtt-tooltip-icon{left:-44px;top:-1px}
+.wowhead-tooltip-screen-caption{bottom:5px;font-size:21px;font-weight:600;left:5px;position:absolute;right:5px;z-index:1}
+.wowhead-tooltip-screen-caption a{background:#303030;border-radius:4px;color:#fff;display:block;height:50px;line-height:50px;overflow:hidden;text-align:center;text-overflow:ellipsis}
+.wowhead-tooltip-screen-caption a:first-child{float:left;width:calc(50% - 2.5px)}
+.wowhead-tooltip-screen-caption a:last-child{margin:0 0 0 auto;width:calc(50% - 2.5px)}
+.wowhead-tooltip-screen-caption a:first-child:last-child{box-shadow:0 0 100px #000;float:none;margin:0;width:auto}
+.wowhead-tooltip-screen-caption a .fa{margin-right:5px}
+@media screen and (max-width: 320px){.wowhead-tooltip-screen-inner-wrapper{bottom:0}
+.wowhead-tooltip-screen-caption{bottom:auto;left:auto;right:53px;top:4px;z-index:3}
+.wowhead-tooltip-screen-caption a:first-child:last-child{background:#393;border-radius:99px;height:0 !important;line-height:39px;overflow:hidden;padding:39px 39px 0 0;width:0 !important}
+.wowhead-tooltip-screen-caption a .fa{display:block;left:0;margin-right:0;position:absolute;right:0;top:0}}
+@media screen and (max-width: 407px){.wowhead-tooltip-screen-inner-box .wowhead-tooltip .whtt-tooltip-icon{left:-1px;top:-44px}}
+.wowhead-tooltip{box-sizing:border-box;max-width:100%;overflow:visible !important;visibility:hidden;z-index:2147483647}
+.wowhead-tooltip a{text-decoration:none}
+.wowhead-tooltip a:hover{text-decoration:underline}
+.wowhead-tooltip table{border-spacing:0;border-collapse:collapse;margin:0;width:auto}
+.wowhead-tooltip td{max-width:500px}
+.wowhead-tooltip td td{overflow:hidden;text-overflow:ellipsis}
+@media screen and (max-width: 599px){.wowhead-tooltip table,.wowhead-tooltip th,.wowhead-tooltip td{white-space:normal !important}}
+.wowhead-tooltip table,.wowhead-tooltip td,.wowhead-tooltip th,.wowhead-tooltip tbody{border:0 !important}
+.wowhead-tooltip td table td table{width:99.5%}
+.wowhead-tooltip td,.wowhead-tooltip th{background:url("https://wow.zamimg.com/images/wow/tooltip.png");color:#fff;font-family:Verdana,"Open Sans",Arial,"Helvetica Neue",Helvetica,sans-serif;font-size:12px;line-height:17px}
+.wowhead-tooltip th{padding:3px;vertical-align:top}
+.wowhead-tooltip td{padding:8px 4px 1px 9px;text-align:left;vertical-align:top}
+.wowhead-tooltip b{color:inherit !important;font-size:14px;line-height:19px;font-weight:normal}
+.wowhead-tooltip b>a{color:inherit;font:inherit}
+.wowhead-tooltip[data-status=error] td{color:#ff4040}
+.wowhead-tooltip[data-status=loading] td:before{animation:rotate-1s 1s linear infinite;background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' height='100%' width='100%' aria-label='Loading' fill='none' class='rotate-1s' style='box-sizing: content-box; color: rgb(255, 255, 255)' viewBox='0 0 16 16'><circle id='circle' cx='8' cy='8' r='7' stroke='currentColor' stroke-width='1' stroke-opacity='0.25' vector-effect='non-scaling-stroke'></circle><path id='line' d='M15 8a7.002 7.002 0 00-7-7' stroke='currentColor' stroke-width='1' stroke-linecap='round' vector-effect='non-scaling-stroke'></path></svg>") center no-repeat;display:inline-block;height:.9em;line-height:0;width:.9em;content:"";margin-right:5px;position:relative;top:1px}
+.wowhead-tooltip div.indent{padding-left:.6em}
+.wowhead-tooltip td th,.wowhead-tooltip td td{background:none}
+.wowhead-tooltip td th{padding:0 0 0 4em;text-align:right;font-weight:normal}
+.wowhead-tooltip td td{padding:0;text-align:left}
+.wowhead-tooltip td blockquote{background:rgba(0,0,0,0);border-radius:0;padding:0;margin:0 10px}
+.wowhead-tooltip .whtt-tooltip-icon{height:44px;left:-44px;margin:0 !important;padding:0;position:absolute;top:-1px;width:44px}
+.wowhead-tooltip table.shrink b{font-size:12px;line-height:15px}
+.wowhead-tooltip table.shrink td,.wowhead-tooltip table.shrink th{font-size:10px;line-height:14px}
+.wowhead-tooltip .mapper{margin:2px 0 3px 1px;border:none}
+.wowhead-tooltip ins{border-bottom:1px dotted;color:#5df644;text-decoration:none}
+.wowhead-tooltip del{border-bottom:1px dotted;color:#ff8040;text-decoration:none}
+.wowhead-tooltip .iconsmall ins,.wowhead-tooltip .iconsmall del,.wowhead-tooltip .iconmedium ins,.wowhead-tooltip .iconmedium del,.wowhead-tooltip .iconlarge ins,.wowhead-tooltip .iconlarge del,.wowhead-tooltip .iconblizzard ins,.wowhead-tooltip .iconblizzard del{border:0}
+.wowhead-tooltip .wowhead-tooltip-requirements{white-space:normal}
+.wowhead-tooltip .whtt-scroll{overflow:auto !important;position:relative !important}
+.wowhead-tooltip .whtt-scroll:after{background:linear-gradient(0deg, rgba(0, 0, 0, 0.5) 0%, rgba(0, 0, 0, 0) 100%);bottom:0;display:none;height:20px;left:0;position:absolute;width:100%}
+.wowhead-tooltip[data-height=restricted] .whtt-scroll:after{content:"";display:block}
+.wowhead-tooltip .whtt-name{color:inherit}
+.wowhead-tooltip .whtt-skill-category{color:#6bf}
+.wowhead-tooltip .whtt-rank{color:aqua}
+.wowhead-tooltip .whtt-transmogrified-to{color:#ff80ff}
+.wowhead-tooltip .screenshot{background:no-repeat top left;background-size:contain;display:inline-block;height:100%;min-height:250px;pointer-events:none;position:absolute;right:-300px;top:0;width:300px}
+.wowhead-tooltip-item-classes,.wowhead-tooltip-item-races{white-space:normal}
+.wowhead-tooltip-npc-graphic td{overflow:visible !important}
+.wowhead-tooltip-npc-graphic td>div{pointer-events:none;position:relative;text-align:center;top:-3px}
+.wowhead-tooltip-npc-graphic td>div img{display:block;margin:-64px auto 0}
+.wowhead-tooltip-powered{background:url("https://wow.zamimg.com/images/logos/wh-logo-54.png") left bottom no-repeat;display:none;font-size:8px;left:calc(100% + 3px);min-width:54px;padding:0 0 43px;position:absolute;text-align:center;text-transform:uppercase;top:2px;white-space:nowrap}
+@media(-webkit-min-device-pixel-ratio: 1.5),(min-resolution: 144dpi){.wowhead-tooltip-powered{background-image:url("https://wow.zamimg.com/images/logos/wh-logo-81.png");background-size:54px auto}}
+.wowhead-tooltip-inline .wowhead-tooltip{display:inline-block;position:relative;z-index:unset}
+.wowhead-tooltip-inline-icon .wowhead-tooltip{margin-left:44px}
+.wowhead-tooltip-inline[data-markup-tooltip-icon=false] .whtt-tooltip-icon{display:none}
+.wowhead-tooltip-inline[data-markup-tooltip-icon=false] .wowhead-tooltip{margin-left:0}
+.wowhead-tooltip .icontinyl{padding-left:1.3em !important}
+.wowhead-tooltip .icontinyr{padding-right:1.3em !important}

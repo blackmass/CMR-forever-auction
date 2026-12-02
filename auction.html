@@ -1,0 +1,109 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="__sdk/theme.css">
+<link rel="stylesheet" href="data/tooltip.css">
+<style>
+  html, body { height: 100%; overflow: hidden; }                      /* (the page itself never scrolls: a tooltip that sticks out must not make a scroll bar) */
+  * { scrollbar-width: thin; scrollbar-color: #555 transparent; }        /* (the scroll bars of the translation window and the options: thin and dark) */
+  ::-webkit-scrollbar { width: 8px; height: 8px; } ::-webkit-scrollbar-thumb { background: #555; border-radius: 4px; } ::-webkit-scrollbar-track, ::-webkit-scrollbar-corner { background: transparent; }
+  body { padding: 0; margin: 0; font-size: 13px; display: flex; flex-direction: column; box-sizing: border-box; }
+  button, select, input, textarea { font-size: 13px; }
+  /* the top: the title with the choice of the settings, then the age of the data + the button, and the search */
+  .head { display: flex; align-items: baseline; gap: 8px; padding: 8px 12px 2px; }
+  .head b { font-size: 15px; }
+  .top { display: flex; align-items: center; gap: 8px; padding: 6px 12px; }
+  input[type=search] { box-sizing: border-box; background: var(--panel); color: var(--text); border: 1px solid var(--line); border-radius: 4px; padding: 5px 8px; font: inherit; }
+  input[type=search]:focus { outline: 1px solid var(--accent); border-color: var(--accent); }
+  .top .age { white-space: nowrap; text-align: right; color: var(--dim); }
+  .top .age small { font-size: 11px; }
+  .top input[type=search] { flex: 1; min-width: 0; }
+  #msg { padding: 0 12px 4px; min-height: 1em; }
+  #err { color: var(--bad); }
+  /* the middle: the kinds on the left, the list (or the auctions of one item) on the right */
+  #layout { flex: 1; min-height: 0; display: flex; gap: 8px; padding: 0 12px 10px; }
+  #tree { width: 190px; flex: none; overflow-y: auto; border: 1px solid var(--line); border-radius: 4px; background: var(--panel); padding: 4px; }
+  #tree button { display: flex; justify-content: space-between; gap: 6px; width: 100%; text-align: left; margin: 1px 0; padding: 4px 8px; border-radius: 3px; background: transparent; border-color: transparent; }
+  #tree button.l1 { padding-left: 20px; font-size: 12px; }
+  #tree button.l2 { padding-left: 32px; font-size: 12px; }
+  #tree button:hover { border-color: var(--line); }
+  #tree button.on { border-color: var(--accent); color: var(--accent); background: rgba(230,198,110,.08); }
+  #tree .cnt { color: var(--dim); font-size: 11px; }
+  #tree hr { margin: 6px 0; }
+  #pane { flex: 1; min-width: 0; min-height: 0; display: flex; flex-direction: column; border: 1px solid var(--line); border-radius: 4px; background: var(--panel); }
+  #listview, #detail { flex: 1; min-height: 0; display: flex; flex-direction: column; }
+  #listview[hidden], #detail[hidden], #empty[hidden], #layout[hidden], #reqpanel[hidden] { display: none; }
+  #listbox { flex: 1; min-height: 0; overflow-y: auto; }
+  #reqpanel { flex: 1; min-height: 0; display: flex; flex-direction: column; border-top: 2px solid var(--line); padding: 8px 10px; gap: 6px; overflow-y: auto; }
+  #reqpanel textarea { flex: 1; min-height: 60px; resize: none; }
+  #listview.split #listbox { flex: 1 1 50%; }
+  #listview.split #reqpanel { flex: 1 1 50%; }
+  #empty { padding: 24px; }
+  table.grid { border-collapse: collapse; width: 100%; table-layout: fixed; }
+  .grid th, .grid td { text-align: left; padding: 3px 8px; border-bottom: 1px solid rgba(128,128,128,.2); vertical-align: top; overflow: hidden; text-overflow: ellipsis; }
+  .grid thead th.sort { white-space: normal; line-height: 1.2; padding-left: 4px; padding-right: 8px; vertical-align: bottom; }
+  .grid thead th { vertical-align: bottom; position: sticky; top: 0; background: var(--bg); z-index: 2; border-bottom: 1px solid var(--line); white-space: nowrap; }
+  .grid td.r, .grid th.r { text-align: right; }
+  .grid th.sort { cursor: pointer; user-select: none; }
+  .grid th.sort:hover { text-decoration: underline; }
+  /* the unknown items stand out (the kind "미분류" and the note under a name that is not known) */
+  :root { --unk: #ff6fb5; }
+  #tree button.unk, #tree button.unk .cnt, .unk { color: var(--unk); }
+  #tree button.unk.on { border-color: var(--unk); background: rgba(255,111,181,.10); }
+  /* a price: the three parts in the colours of the game's coins, each in a column of its own (tabular digits), so that 1g 00s 00c and 12g 05s 40c line up */
+  .mn { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .mn i { font-style: normal; display: inline-block; text-align: right; }
+  .mn.tight i { min-width: 0; margin-left: 0; } .mn.tight i + i { margin-left: .35em; } .mn.tight i:empty { display: none; }
+  .mn .mg { color: #ffd100; min-width: 5.2ch; } .mn .ms { color: #a8b3c2; min-width: 2.9ch; margin-left: .35em; } .mn .mc { color: #eda55f; min-width: 2.9ch; margin-left: .35em; }
+  .pick { cursor: pointer; }
+  .pick:hover td { background: rgba(128,128,128,.15); }
+  .mono { font-family: Consolas, monospace; font-size: 12px; word-break: break-all; }
+  .listhead { display: flex; justify-content: space-between; padding: 4px 10px; border-bottom: 1px solid var(--line); }
+  #detailbody { flex: 1; min-height: 0; overflow-y: auto; padding: 8px 10px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin: 6px 0; }
+  details { margin: 8px 10px; }
+  /* The tooltip of an item is Wowhead's own script (tooltips.js): it makes <div class="wowhead-tooltip"> and puts it near the mouse. Wowhead's style sheet is not opened from the
+     network (the program never opens styles of another site); the part of it that draws the tooltip is kept in data/tooltip.css (tools/build_tooltip_css.mjs: only the rules that
+     start with .wowhead-tooltip, and the coins, icons and sockets inside a tooltip put under it), so the tooltip looks as on Wowhead and touches nothing else on the page.
+     Here only: the link that holds the name looks like the text around it, the tooltip does not take the mouse (it would flicker), and --tip-max (not set: Wowhead's own width,
+     which the script works out from the text) can cap its width, e.g. 250px like the tooltips of the links of the translation window (the program's TIP_MAX_W). */
+  a.tl { color: inherit; text-decoration: none; display: block; }
+  .wowhead-tooltip { pointer-events: none !important; z-index: 10; max-width: var(--tip-max, none); font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Segoe UI", Arial, sans-serif; }
+  .wowhead-tooltip > table { background-color: #0b0b16; border-radius: 3px; }        /* (an opaque dark base: the tooltip of Wowhead is a little see-through and is made for a dark page) */
+  #err { color: #d9534f; }
+</style>
+</head>
+<body>
+<div class="head"><b>경매장 조회</b> <span class="note" id="what"></span></div>
+<div class="top">
+  <span class="age"><span id="age" title=""></span> <small id="cycle">(1시간 주기)</small></span>
+  <button id="get" title="경매 자료를 지금 다시 받습니다">지금 갱신</button>
+  <input id="text" type="search" placeholder="이름 또는 아이템 번호 검색">
+</div>
+<div id="msg" class="note"><span id="status"></span> <span id="err"></span> <span id="tipsnote"></span></div>
+<div id="empty" class="note" hidden></div>
+<div id="layout" hidden>
+  <nav id="tree"></nav>
+  <div id="pane">
+    <div id="listview">
+      <div class="listhead"><span class="note" id="listtitle"></span><span class="note" id="count"></span></div>
+      <div id="listbox">
+        <div id="list"></div>
+      </div>
+      <div id="reqpanel" hidden>
+        <b>게임에서 정보 받기</b>
+        <div class="note" id="reqinfo"></div>
+        <textarea id="reqtext" readonly spellcheck="false"></textarea>
+        <div class="bar"><button id="reqcopy">복사</button> <span class="note" id="reqcopied"></span> <span class="note" id="gamestate"></span></div>
+      </div>
+    </div>
+    <div id="detail" hidden>
+      <div class="listhead"><button id="back">← 뒤로</button><span class="note" id="detailnote"></span></div>
+      <div id="detailbody"></div>
+    </div>
+  </div>
+</div>
+<script>window.whTooltips = { colorLinks: false, iconizeLinks: false, renameLinks: false };</script>
+<script src="https://wow.zamimg.com/js/tooltips.js"></script>
+<script src="__sdk/plugin.js"></script>
+<script type="module" src="auction.mjs"></script>
+</body></html>
