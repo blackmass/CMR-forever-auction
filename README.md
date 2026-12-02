@@ -32,7 +32,7 @@ ChatMatrixReader용 플러그인입니다. 블리자드 경매장 API로 경매 
 - 다른 사이트의 코드 실행: `wow.zamimg.com`, `nether.wowhead.com` (Wowhead의 툴팁 스크립트. 허용을 바꾸면 플러그인이 다시 시작됩니다)
 
 # 처음 세팅
-1. 블리자드 개발자 포털에서 클라이언트를 만들어 Client ID와 Client Secret을 받습니다. 리다이렉트 주소는 쓰이지 않습니다.
+1. 블리자드 개발자 포털(<a href="https://community.developer.battle.net/access/clients">link</a>)에서 클라이언트를 만들어 Client ID와 Client Secret을 받습니다. 리다이렉트 주소, 서비스 주소는 쓰이지 않습니다. (주의 할것은 Client Name이 다른것과 중복되면 에러가 나는데 이유를 알려주지 않습니다. 그러니 'test app3455' 처럼 중복되지 않는 이름으로 짓고 url 두개는 비우고, do not use 체크 하고. 용도는 그냥 test로 두어도 됩니다.)
 2. 옵션 → 플러그인 → 이 플러그인의 설정에서 **서버(룰셋)**와 **진영**을 고르고, Client ID와 Secret을 넣고 "저장"을 누릅니다. "연결 시험"으로 토큰이 받아지는지 봅니다.
 3. **게임 언어**를 게임 클라이언트의 언어와 같게 둡니다 (기본 `koKR`). 이 언어가 아닌 이름은 버립니다.
 4. "경매장 창 열기"를 누릅니다. 자동 갱신이 켜져 있으면(기본) 곧 자료가 보이고, 아니면 "지금 갱신"을 누릅니다.
