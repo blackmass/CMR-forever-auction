@@ -1,3 +1,6 @@
+
+<img width="942" height="686" alt="image" src="https://github.com/user-attachments/assets/2cbb1a9f-59fe-4ca8-b597-563f8f80371a" />
+
 # 경매장 조회
 ChatMatrixReader용 플러그인입니다. 블리자드 경매장 API로 경매 자료를 받아서, 번역창 옆의 전용 창에서 실제 경매장처럼 보여 줍니다. 게임의 아이템 툴팁과 번역창의 아이템 링크 툴팁 아래에도 경매장 최저가를 붙여 줍니다.
 
